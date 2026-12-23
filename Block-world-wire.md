@@ -1,0 +1,18 @@
+A 2D block world you can dig and build in.
+
+## What it carries
+
+A 2D block world you can dig and build in.
+
+## The rule
+
+A wire joins an output to an input of the same type. Sockets are colored by type, and the app refuses a wire that does not fit.
+
+## Nodes that make block world (1)
+
+- [Voxel World](https://github.com/GustafMos/rsmps/wiki/Voxel-World)
+
+## Nodes that take block world (2)
+
+- [Draw Blocks](https://github.com/GustafMos/rsmps/wiki/Draw-Blocks)
+- [Platformer](https://github.com/GustafMos/rsmps/wiki/Platformer)

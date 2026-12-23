@@ -1,0 +1,49 @@
+Keeps only some of the regions, for example only the biggest one or only the ones called "person".
+
+| | |
+| --- | --- |
+| Family | Detect & Track |
+| Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
+| Last updated | [0.57.0](https://github.com/GustafMos/rsmps/releases/tag/v0.57.0) (2026-11-27) |
+| Used in | No built-in template yet |
+
+## Known limitations
+
+None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/new/choose).
+
+## How to use
+
+1. Wire regions into Regions to filter.
+2. Choose what to keep: label, score, id or position in the list.
+3. Wire the result into any region node.
+
+## Needs to be wired
+
+- **Regions to filter** _(needed)_: The list of regions to pick from.
+
+## In more detail
+
+Keeps only some of the regions: by label, minimum score, id, or position in the list (for example only the largest, or only region number 3).
+
+## Settings
+
+- **Label contains**: Comma-separated words, e.g. "person, car". Put ! in front to exclude: "!blob". Empty = any. Text.
+- **Minimum score**: Starts at 0. Goes from 0 to 1.
+- **Only these ids**: Comma-separated ids from Track. Empty = any. Text.
+- **Order by**: Choices: Keep order; Largest first; Smallest first; Best score first; Left to right; Top to bottom; Closest to center first. Starts as Keep order.
+- **Start at number**: 0 is the first region after ordering. Starts at 0. Goes from 0 to 1000, whole numbers only.
+- **Count**: Order by Largest, start at 0, count 1 = only the largest. Starts at 0. Goes from 0 to 1000, whole numbers only.
+- **Remove these**: A switch, off to start with.
+
+## Wires in
+
+- [Regions to filter](https://github.com/GustafMos/rsmps/wiki/Regions-wire) _(needed)_: Areas found in the picture (such as faces or objects), each with a box.
+
+## Wires out
+
+- [Regions](https://github.com/GustafMos/rsmps/wiki/Regions-wire): Areas found in the picture (such as faces or objects), each with a box.
+
+## Connect next
+
+- [Tracker](https://github.com/GustafMos/rsmps/wiki/Tracker)
+- [Transform Regions](https://github.com/GustafMos/rsmps/wiki/Transform-Regions)

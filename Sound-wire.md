@@ -1,0 +1,82 @@
+Sound.
+
+## What it carries
+
+Sound.
+
+Sound travels on its own wires. Join it to Audio Output to hear it.
+
+## The rule
+
+A wire joins an output to an input of the same type. Sockets are colored by type, and the app refuses a wire that does not fit.
+
+## Nodes that make sound (39)
+
+- [Chorus](https://github.com/GustafMos/rsmps/wiki/Chorus)
+- [Compressor](https://github.com/GustafMos/rsmps/wiki/Compressor)
+- [Delay](https://github.com/GustafMos/rsmps/wiki/Delay)
+- [Distortion](https://github.com/GustafMos/rsmps/wiki/Distortion)
+- [Equalizer](https://github.com/GustafMos/rsmps/wiki/Equalizer)
+- [Audio Filter](https://github.com/GustafMos/rsmps/wiki/Audio-Filter)
+- [Flanger](https://github.com/GustafMos/rsmps/wiki/Flanger)
+- [Gain & Pan](https://github.com/GustafMos/rsmps/wiki/Gain-and-Pan)
+- [Noise Gate](https://github.com/GustafMos/rsmps/wiki/Noise-Gate)
+- [Limiter](https://github.com/GustafMos/rsmps/wiki/Limiter)
+- [Mixer](https://github.com/GustafMos/rsmps/wiki/Mixer)
+- [Pitch Correction](https://github.com/GustafMos/rsmps/wiki/Pitch-Correction)
+- [Pitch Shift](https://github.com/GustafMos/rsmps/wiki/Pitch-Shift)
+- [Reverb](https://github.com/GustafMos/rsmps/wiki/Reverb)
+- [Stereo Width](https://github.com/GustafMos/rsmps/wiki/Stereo-Width)
+- [Tremolo](https://github.com/GustafMos/rsmps/wiki/Tremolo)
+- [Audio File](https://github.com/GustafMos/rsmps/wiki/Audio-File)
+- [Audio Timeline](https://github.com/GustafMos/rsmps/wiki/Audio-Timeline)
+- [Microphone](https://github.com/GustafMos/rsmps/wiki/Microphone)
+- [Oscillator](https://github.com/GustafMos/rsmps/wiki/Oscillator)
+- [Outlines to Audio](https://github.com/GustafMos/rsmps/wiki/Outlines-to-Audio)
+- [Points to Audio](https://github.com/GustafMos/rsmps/wiki/Points-to-Audio)
+- [Camera In](https://github.com/GustafMos/rsmps/wiki/Camera-In)
+- [Media In](https://github.com/GustafMos/rsmps/wiki/Media-In)
+- [Phone Link](https://github.com/GustafMos/rsmps/wiki/Phone-Link)
+- [Screen Capture](https://github.com/GustafMos/rsmps/wiki/Screen-Capture)
+- [Browser Source](https://github.com/GustafMos/rsmps/wiki/Browser-Source)
+- [Bass](https://github.com/GustafMos/rsmps/wiki/Bass)
+- [Chip Synth](https://github.com/GustafMos/rsmps/wiki/Chip-Synth)
+- [Drum Machine](https://github.com/GustafMos/rsmps/wiki/Drum-Machine)
+- [Drum Synth](https://github.com/GustafMos/rsmps/wiki/Drum-Synth)
+- [FM Synth](https://github.com/GustafMos/rsmps/wiki/FM-Synth)
+- [Organ](https://github.com/GustafMos/rsmps/wiki/Organ)
+- [Pluck Synth](https://github.com/GustafMos/rsmps/wiki/Pluck-Synth)
+- [Sampler](https://github.com/GustafMos/rsmps/wiki/Sampler)
+- [Strings & Pad](https://github.com/GustafMos/rsmps/wiki/Strings-and-Pad)
+- [Synth](https://github.com/GustafMos/rsmps/wiki/Synth)
+- [Media Timeline](https://github.com/GustafMos/rsmps/wiki/Media-Timeline)
+- [Recorder](https://github.com/GustafMos/rsmps/wiki/Recorder)
+
+## Nodes that take sound (26)
+
+- [Chorus](https://github.com/GustafMos/rsmps/wiki/Chorus)
+- [Compressor](https://github.com/GustafMos/rsmps/wiki/Compressor)
+- [Delay](https://github.com/GustafMos/rsmps/wiki/Delay)
+- [Distortion](https://github.com/GustafMos/rsmps/wiki/Distortion)
+- [Equalizer](https://github.com/GustafMos/rsmps/wiki/Equalizer)
+- [Audio Filter](https://github.com/GustafMos/rsmps/wiki/Audio-Filter)
+- [Flanger](https://github.com/GustafMos/rsmps/wiki/Flanger)
+- [Gain & Pan](https://github.com/GustafMos/rsmps/wiki/Gain-and-Pan)
+- [Noise Gate](https://github.com/GustafMos/rsmps/wiki/Noise-Gate)
+- [Limiter](https://github.com/GustafMos/rsmps/wiki/Limiter)
+- [Mixer](https://github.com/GustafMos/rsmps/wiki/Mixer)
+- [Pitch Correction](https://github.com/GustafMos/rsmps/wiki/Pitch-Correction)
+- [Pitch Shift](https://github.com/GustafMos/rsmps/wiki/Pitch-Shift)
+- [Reverb](https://github.com/GustafMos/rsmps/wiki/Reverb)
+- [Stereo Width](https://github.com/GustafMos/rsmps/wiki/Stereo-Width)
+- [Tremolo](https://github.com/GustafMos/rsmps/wiki/Tremolo)
+- [Audio Output](https://github.com/GustafMos/rsmps/wiki/Audio-Output)
+- [Audio Timeline](https://github.com/GustafMos/rsmps/wiki/Audio-Timeline)
+- [Envelope Follower](https://github.com/GustafMos/rsmps/wiki/Envelope-Follower)
+- [Beat Detector](https://github.com/GustafMos/rsmps/wiki/Beat-Detector)
+- [Oscilloscope](https://github.com/GustafMos/rsmps/wiki/Oscilloscope)
+- [Audio to Points](https://github.com/GustafMos/rsmps/wiki/Audio-to-Points)
+- [Audio to MIDI](https://github.com/GustafMos/rsmps/wiki/Audio-to-MIDI)
+- [Media Timeline](https://github.com/GustafMos/rsmps/wiki/Media-Timeline)
+- [Recorder](https://github.com/GustafMos/rsmps/wiki/Recorder)
+- [Page](https://github.com/GustafMos/rsmps/wiki/Page)

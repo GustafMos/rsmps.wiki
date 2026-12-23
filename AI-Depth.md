@@ -1,0 +1,55 @@
+Real depth from a neural model (Depth Anything V2 Small) that runs on your own GPU, nothing is uploaded.
+
+| | |
+| --- | --- |
+| Family | Composite |
+| Added in | [0.7.0](https://github.com/GustafMos/rsmps/releases/tag/v0.7.0) (2026-11-17) |
+| Last updated | [0.90.0-beta.48](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.48) (2026-12-22) |
+| Used in | No built-in template yet |
+
+## Known limitations
+
+- Needs a 50 MB model that you download once in the app.
+- The command line cannot run the AI model. It uses a result you already made in the app.
+
+## How to use
+
+1. Wire a picture into Picture.
+2. Change Model size, Every N frames and Smoothing in time in the panel until it looks right. Every N frames: Run the model on every Nth frame and blend the frames in between. 2 to 4 is fine for slow footage and much faster.
+3. Its outputs are Depth, Preview and Mask (near = white): wire the ones you need into the nodes that use them.
+
+## Needs to be wired
+
+- **Picture** _(needed)_: Wire a picture here.
+
+## In more detail
+
+Real depth from a neural model (Depth Anything V2 Small) that runs on your own GPU, nothing is uploaded. Press Estimate depth once: it walks the clip, keeps the depth steady from frame to frame and stores it with the project. White = near, like Depth from Image, so it plugs into Image to Splats, Defocus, Depth Slice and Image to 3D. Needs a 50 MB model you download yourself (Plugins, AI models). Until it has run, the node shows the quick Depth from Image guess.
+
+## Settings
+
+- **Model size**: Long side of the picture given to the model. 392 is fastest, 518 is what the model was trained at, 700 adds a little fine detail and is slower. Choices: 392 px, fast; 518 px, balanced; 700 px, detailed. Starts as 518 px, balanced.
+- **Every N frames**: Run the model on every Nth frame and blend the frames in between. 2 to 4 is fine for slow footage and much faster. Starts at 1. Goes from 1 to 30, whole numbers only.
+- **Smoothing in time**: Blends each frame with its neighbors so depth does not shimmer. It backs off where a pixel changes fast (moving edges). The overall near-to-far range is always kept steady across the clip. Starts at 0.5. Goes from 0 to 1.
+- **Detail**: High detail also runs the model on overlapping parts of the picture, each at the full Model size, and lays their fine detail (hair, fingers, wires) over the whole-picture result. High is 4 more model runs per frame, Very high is 9 more, and the stored depth is 1.6 or 2.4 times larger per side. It helps most when the picture is larger than the Model size. Choices: Standard; High, 2 x 2 tiles; Very high, 3 x 3 tiles. Starts as Standard.
+- **Edge detail**: Moves the soft edges of the depth onto the edges of the picture, so outlines are crisp and sit where the picture has them. 0 is off: the plain enlarged depth. It never copies the picture into the depth, and changing it does not re-run the model. Starts at 1. Goes from 0 to 1.
+- **Edge reach**: How far Edge detail looks for the matching edge of the picture, as a share of the long side. Raise it when edges are still soft or sit beside the outline, lower it when small parts take the depth of what is behind them. Starts at 1 percent. Goes from 0.2 to 4.
+- **Near level**: Output value of the nearest depth. Move both levels toward each other for a shallower scene. Changing it does not re-run the model. Starts at 1. Goes from 0 to 1.
+- **Far level**: Output value of the farthest depth. Starts at 0. Goes from 0 to 1.
+- **Invert**: Black = near. A switch, off to start with.
+
+## Wires in
+
+- [Picture](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(needed)_: A picture (one frame of a picture or video).
+
+## Wires out
+
+- [Depth](https://github.com/GustafMos/rsmps/wiki/Picture-wire): A picture (one frame of a picture or video).
+- [Preview](https://github.com/GustafMos/rsmps/wiki/Picture-wire): A picture (one frame of a picture or video).
+- [Mask (near = white)](https://github.com/GustafMos/rsmps/wiki/Mask-one-channel-wire): A black and white picture that says where an effect applies (white = yes).
+
+## Connect next
+
+- [Depth from Image](https://github.com/GustafMos/rsmps/wiki/Depth-from-Image)
+- [Depth Remap](https://github.com/GustafMos/rsmps/wiki/Depth-Remap)
+- [Depth Slice](https://github.com/GustafMos/rsmps/wiki/Depth-Slice)

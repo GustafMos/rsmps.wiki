@@ -1,0 +1,69 @@
+Cleans up a photo or scan of a drawing on paper: even light, white paper, no color cast. It can also keep only the ink.
+
+| | |
+| --- | --- |
+| Family | Color |
+| Added in | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) (2026-11-16) |
+| Last updated | next beta |
+| Used in | 1 built-in template or preset |
+
+## Known limitations
+
+None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/new/choose).
+
+## How to use
+
+1. Wire a picture into Image.
+2. You can also wire a mask into Mask (optional).
+3. Change Paper estimate, Remove color cast and Black point in the panel until it looks right. Paper estimate: Larger than the thickest drawn shape. Smaller follows shadows more closely, but eats big filled areas.
+4. Use the Image output: wire it into the next effect, or into Output to see the result.
+
+## Needs to be wired
+
+- **Image** _(needed)_: Wire a picture here.
+
+## In more detail
+
+Cleans up a photo or scan of a drawing on paper: evens out shadows and uneven light, turns the paper white, removes color casts and faint printed guides, and can output just the ink on a transparent background.
+
+## Settings
+
+- **Paper estimate**: Larger than the thickest drawn shape. Smaller follows shadows more closely, but eats big filled areas. Starts at 40 pixels. Goes from 4 to 600.
+- **Remove color cast**: 1 = paper becomes neutral white, 0 = keep its tint. Starts at 1. Goes from 0 to 1.
+- **Black point**: Starts at 0.04. Goes from 0 to 0.5.
+- **White point**: Anything this bright or brighter becomes pure white, which wipes out paper noise. Starts at 0.9. Goes from 0.5 to 1.
+- **Midtones**: Starts at 1. Goes from 0.3 to 3.
+- **Fade faint guides**: Marks lighter than this (after cleaning) are erased: pale printed guide lines and grid. Starts at 0. Goes from 0 to 0.5.
+- **Output**: Choices: On white paper; Ink only. Starts as On white paper.
+- **Ink threshold**: Starts at 0.12. Goes from 0 to 0.9.
+- **Ink edge softness**: Starts at 0.12. Goes from 0.005 to 0.6.
+- **Red**: A switch, on to start with.
+- **Green**: A switch, on to start with.
+- **Blue**: A switch, on to start with.
+- **Alpha**: A switch, on to start with.
+- **Brightness from**: 0 to 1 = everything. 0 to 0.3 = only the shadows. 0.7 to 1 = only the highlights. Starts at 0. Goes from 0 to 1.
+- **Brightness to**: 0 to 1 = everything. 0 to 0.3 = only the shadows. Starts at 1. Goes from 0 to 1.
+- **Softness**: How gently the edge of the brightness range fades. Starts at 0.05. Goes from 0 to 0.5.
+- **Invert**: Flip what is affected: the brightness range and the mask. A switch, off to start with.
+- **Mix**: Starts at 1. Goes from 0 to 1.
+
+## Wires in
+
+- [Image](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(needed)_: A picture (one frame of a picture or video).
+- [Mask](https://github.com/GustafMos/rsmps/wiki/Mask-one-channel-wire) _(optional)_: A black and white picture that says where an effect applies (white = yes).
+
+## Wires out
+
+- [Image](https://github.com/GustafMos/rsmps/wiki/Picture-wire): A picture (one frame of a picture or video).
+
+## Connect next
+
+- [Remove Printed Guide](https://github.com/GustafMos/rsmps/wiki/Remove-Printed-Guide)
+- [White Balance](https://github.com/GustafMos/rsmps/wiki/White-Balance)
+- [Color Correct](https://github.com/GustafMos/rsmps/wiki/Color-Correct)
+
+## See it working
+
+These templates use it. Open one and press play.
+
+- **Scanned drawing cleanup** (template): Photos or scans of pencil drawings: remove the paper, keep the line.

@@ -1,0 +1,40 @@
+A linear, radial or mirrored ramp between two points. Good for fades, vignettes and graduated filters.
+
+| | |
+| --- | --- |
+| Family | Mask |
+| Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
+| Last updated | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
+| Used in | 1 built-in template or preset |
+
+## Known limitations
+
+None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/new/choose).
+
+## How to use
+
+1. It already works on its own. To feed it, wire a picture into Size from.
+2. Change Type, Start and End in the panel until it does what you want. Start: Gives value 0.
+3. Use the Mask output: wire it into the Mask socket of an effect to limit where it works.
+
+## Settings
+
+- **Type**: Choices: Linear; Radial; Reflected; Conical. Starts as Linear.
+- **Start**: Gives value 0. Two numbers, starting at 0.5 and 0.2 of the picture size (0 to 1).
+- **End**: Gives value 1. Two numbers, starting at 0.5 and 0.8 of the picture size (0 to 1).
+- **Smooth ends**: A switch, off to start with.
+- **Invert**: A switch, off to start with.
+
+## Wires in
+
+- [Size from](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video).
+
+## Wires out
+
+- [Mask](https://github.com/GustafMos/rsmps/wiki/Mask-one-channel-wire): A black and white picture that says where an effect applies (white = yes).
+
+## Connect next
+
+- [Shape Mask](https://github.com/GustafMos/rsmps/wiki/Shape-Mask)
+- [Feather Mask](https://github.com/GustafMos/rsmps/wiki/Feather-Mask)
+- [Dilate / Erode](https://github.com/GustafMos/rsmps/wiki/Dilate-Erode)

@@ -1,0 +1,51 @@
+_From [docs/MODELS_3D.md](https://github.com/GustafMos/rsmps/blob/main/docs/MODELS_3D.md). Edit it there._
+
+A 3D Object, a 3D Character and a 3D Modeler each draw their own picture. To see several of them **together**, so that one stands in front of another and hides it correctly, use a **3D Scene**.
+
+## How to use it
+
+1. Add a 3D Object (a cube, say) and a 3D Character.
+2. Select the cube and press **Put in a 3D Scene** (in the inspector, or right-click the node). A 3D Scene node appears with the cube wired in, and the picture that went to your Output now comes from the scene.
+3. Select the character and press **Put in a 3D Scene** too. It joins the same scene. Now both are in one picture.
+4. Move, turn or resize each one on its own node (Move X / Y / Z, Object scale, Rotate). The scene follows.
+5. Want a different view? Wire a Camera into the scene's Camera. Without one, the scene frames all the models for you.
+
+The light is set on the 3D Scene and lights every model the same. Ground shadow is there too.
+
+## Looking around while you work (Orbit view)
+
+Any picture drawn by 3D nodes can be looked at from other sides without touching your project.
+
+1. Press **Orbit view** at the top right of the viewer (or just hold the middle mouse button and drag on the picture).
+2. Turn around with a middle-drag (or Alt + drag on a laptop). Shift + middle-drag slides the view. The wheel zooms (Ctrl + wheel still zooms the picture itself). On a phone: one finger turns, two fingers pinch to zoom and slide together.
+3. The bar at the top says the final picture still uses the scene camera: exports, the Render queue and the saved project never see this view. **Back to scene camera** leaves Orbit view.
+4. Like the angle? **Use as scene camera** (**Keep this view** on a phone) puts it into the nodes in one undo step: it moves the 3D Camera wired into your objects, or adds one 3D Camera and wires it into all of them. A camera of another kind (Path Camera, tracked camera) is left alone, and the message says so.
+
+Inside, the viewer shows a copy of the graph in which a hidden Viewport Camera node sits in front of each 3D node's Camera input (`src/ui/viewer/orbitView.ts`); only wires change what a node draws. The handles and the 3D Modeler's points use the same view while it is on.
+
+## A shape written as text (recipes)
+
+On a 3D Modeler, choose **Start from: Recipe**, tick **Advanced settings** and write the shape in **Recipe**, for example:
+
+```
+body = tube 0.5 0.07 1                      # a hollow cylinder
+base = cyl 0.48 0.1 | at 0 -0.45 0
+body | join (base) | bevel sharp 0.02
+```
+
+Each line is a shape, then steps after `|`: move, turn, mirror, copy, cut, join, and every tool of the editor (extrude, inset,
+bevel...). A mistake is shown with its line and column and the node draws a plain cube until it is fixed. Once you edit the shape
+by hand your edit is kept; **Start over** goes back to the recipe. `rsmps model help` prints the whole language, and
+`rsmps model check part.recipe --preview part.png` measures a recipe without opening the app (docs/CLI.md).
+
+## Wires
+
+Each model node has a **3D Model** output (it shows when you use it). It carries the real shape, not a picture. A 3D Scene's **3D Models** input takes as many as you like (+ add model).
+
+## Good to know
+
+- 3D Object: your own model file travels as it is; the built-in shapes (cube, sphere, cylinder, cone, torus, pyramid, capsule, octahedron, plane) travel as real meshes. Edge bevel is not part of the shape and Deform is not carried.
+- 3D Character: the pose and face of the current frame travel, so it moves inside the scene.
+- 3D Modeler: your shape with Smooth applied.
+- A Material wired into a model is used by the scene; the node's own Color is then not used (on 3D Object shapes and the 3D Modeler).
+- Glass shows what is behind it, frosted when rough. Up to 4 layers of glass are told apart (farther ones share one). Water, smoke and the Ground shadow are not seen through glass unless Raytraced is on. Glass saved before this keeps hiding what is behind it: turn on **See-through** in the Material's Advanced settings.

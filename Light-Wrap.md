@@ -1,0 +1,54 @@
+Puts a see-through picture (a 3D render, a cutout) over a background and bleeds the background's light onto its edges, so it sits in the shot instead of looking stuck on.
+
+| | |
+| --- | --- |
+| Family | Composite |
+| Added in | [0.90.0-beta.17](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.17) (2026-12-14) |
+| Last updated | [0.90.0-beta.17](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.17) (2026-12-14) |
+| Used in | 1 built-in template or preset |
+
+## Known limitations
+
+None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/new/choose).
+
+## How to use
+
+1. Wire the picture you want to place into Foreground (for example a 3D Scene).
+2. Wire your footage or backdrop into Background.
+3. Raise Width for a wider glow of background light at the edges, and Strength for a brighter one.
+4. Use the Image output: it is the finished picture, background included.
+
+## Needs to be wired
+
+- **Foreground** _(needed)_: Wire the picture to place (it needs see-through parts), such as a 3D Scene.
+- **Background** _(needed)_: Wire the footage or backdrop it goes over.
+
+## In more detail
+
+Lays a picture with see-through parts (like a 3D render) over a background and lets the background light spill onto its edges, so it looks like it is in the same place.
+
+## Settings
+
+- **Width**: How far in from the edge the background light reaches. Starts at 24 pixels. Goes from 1 to 200.
+- **Strength**: How bright the wrapped light is. 0 = plain placement. Starts at 0.7. Goes from 0 to 2.
+
+## Wires in
+
+- [Foreground](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(needed)_: A picture (one frame of a picture or video).
+- [Background](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(needed)_: A picture (one frame of a picture or video).
+
+## Wires out
+
+- [Image](https://github.com/GustafMos/rsmps/wiki/Picture-wire): A picture (one frame of a picture or video).
+
+## Connect next
+
+- [Merge](https://github.com/GustafMos/rsmps/wiki/Merge)
+- [3D Scene](https://github.com/GustafMos/rsmps/wiki/3D-Scene)
+- [Camera Tracker](https://github.com/GustafMos/rsmps/wiki/Camera-Tracker)
+
+## See it working
+
+These templates use it. Open one and press play.
+
+- **Explosion in your footage** (template): Drop in a clip you filmed while moving, press Track on Camera Tracker, and an explosion goes off on the floor of your shot, lighting it and throwing shadows.

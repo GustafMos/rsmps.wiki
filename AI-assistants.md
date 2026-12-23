@@ -1,0 +1,188 @@
+_From [docs/MCP.md](https://github.com/GustafMos/rsmps/blob/main/docs/MCP.md). Edit it there._
+
+Tell Claude what you want ("make my clip look like a worn VHS tape with glow on the bright parts") and it builds
+the node graph for you. It hands back a **link**. Open the link, press **Open in a new tab**, and the finished,
+wired-up graph is there, ready for you to drop your clip into and tweak.
+
+Nothing is uploaded. The link carries the graph itself (never your media), and every wire in it is a real, visible
+wire you can follow, move or delete.
+
+## Desktop app: one switch
+
+In the RSMPS desktop app there is nothing to install.
+
+1. Open **Settings** (the gear at the top).
+2. Find **AI assistant** and turn on **Let AI assistants use RSMPS**.
+3. For Claude Code, paste this into a terminal once:
+
+   `claude mcp add --transport http rsmps http://127.0.0.1:47832/mcp`
+
+It only works on this computer, and only while RSMPS is open and the switch is on. The setup below still works for
+other cases, for example when you do not use the desktop app.
+
+## Set it up (once)
+
+You need [Node.js](https://nodejs.org) 20 or newer and a copy of this repository (the folder with `package.json`).
+
+1. In a terminal, open the repository folder and run `npm install`, then `npm run build:cli`.
+2. Connect it to your assistant:
+
+**Claude desktop**
+
+1. Open Settings, then Developer, then Edit Config. This opens the file `claude_desktop_config.json`.
+2. Add the `rsmps` part (change the path to where the repository is on your computer):
+
+   ```json
+   {
+     "mcpServers": {
+       "rsmps": {
+         "command": "node",
+         "args": ["/full/path/to/rsmps/dist-cli/rsmps.mjs", "mcp"]
+       }
+     }
+   }
+   ```
+
+3. Quit Claude desktop completely and start it again. You should see "rsmps" in the tools list.
+
+**Claude Code**
+
+1. In a terminal run (with your own path):
+
+   ```
+   claude mcp add rsmps -- node /full/path/to/rsmps/dist-cli/rsmps.mjs mcp
+   ```
+
+2. Start `claude` and type `/mcp` to check that `rsmps` is connected.
+
+## Things to ask
+
+- "Make my clip look like a worn VHS tape with glow on the bright parts."
+- "Turn a photo into 16-color pixel art with a dither, then show it on an old arcade monitor."
+- "What looks do you have for pixel art?" (it lists the ready-made looks)
+- "Take the look you just made and add film grain, and make the glow weaker."
+- "Here is a link someone sent me. What does it do?" (paste the link)
+
+## What you get back
+
+1. **A link.** Open it in your browser. The app asks "Open shared graph?"; choose **Open in a new tab**.
+2. **A short explanation of each step**, in plain words.
+3. **What to drop where.** The graph arrives without media: drop your clip or picture on the node called
+   "Drop your media here".
+4. **One to three settings to play with**, and where they are.
+
+If something in the request cannot work (an effect that does not exist, a setting outside its range, a wire that
+does not fit), the assistant is told every problem at once and fixes it before giving you a link.
+
+You can also ask it to save a `.rsmps.json` file on your computer; open it with **Open** in the app.
+
+## Games
+
+Ask for a game ("make a small kart game with a Play button") and the assistant builds it as a game: the link opens
+a game tab with a **Play** button instead of a plain graph. The ready-made games show up in the list of looks.
+
+## Settings you do not see at first
+
+Some effects hide their finer settings until you tick **Advanced settings** on the node. If the assistant changes
+one of them, it ticks that box for you, so you can see exactly what was changed.
+
+## What the assistant can do
+
+| Tool | What it is for |
+| --- | --- |
+| `find_nodes` | Search the effects by what they do ("glow", "film grain") |
+| `describe_node` | Inputs, outputs, settings with their limits, and the "How to use" text of one effect |
+| `handbook` | The node handbook as text: one effect's or wire type's page (what it does, how to use it, every setting in plain words, wires, what to connect next). No arguments gives the index; `query` searches |
+| `list_looks`, `get_look` | The ready-made looks, and one as a starting point |
+| `build_graph` | Check a graph and make the link (`name`, `project`, `nodes`, `wires`, optional `save_to`) |
+| `edit_graph` | Change a graph or a link: add or remove nodes, set settings, add or remove wires |
+| `check_graph` | Check a graph or link and describe it, without changing anything |
+| `check_model` | Build 3D shapes written as recipes and report their sizes, volumes and the gaps between them, with an optional small picture |
+| `make_scene` | A whole 3D scene from one request (shapes, terrain, groups, copies, moving things, lamps, sea, camera), with sizes and a picture |
+| `render_picture` | A PNG of any graph at one or a few times. Only when the server runs on your computer |
+
+Some pictures take longer than a tool call may. The local (stdio) server renders those in the background: `"picture": "best"`
+(raytraced, up to 256 samples or 10 minutes) or `"clip": true` (an mp4 next to `save_to`, or `{seconds, fps, size, raytraced}`)
+on `make_scene` or `render_picture` answers at once with a job id and the normal view. `render_picture {"job": 1}` waits up
+to 50 s and returns what there is; `{"job": 1, "stop": true}` ends it. One job at a time, and it ends with the server.
+
+A graph is described as nodes with short names and wires like `"clip.image -> tape.image"`. The server only creates
+the wires that are written down: nothing is connected for you behind the scenes.
+
+## A 3D object in one request
+
+"I want goggles with frosted glass, metal arms and water falling on them" is one `make_scene` call:
+
+```json
+{ "parts": { "frame": { "recipe": "...", "look": "black plastic" }, "lenses": { "recipe": "...", "look": "frosted glass" } },
+  "water": "rain" }
+```
+
+Recipes may be in any unit (millimetres, say): the server measures the parts, scales the whole to fit, centres it, sets up
+materials, light and camera, and returns an editable link, the sizes in your units and a picture. Also: `jelly`, `view`
+(`front`, `threeQuarter`, `side`, `top`), `light`, `raytraced`, `picture` (`none`, `quick`, `good`), `save_to`.
+Looks are words ("frosted glass", "chrome", "red plastic", "glowing blue"...) or `{ "base": "metal", "color": "#336699", "roughness": 0.4 }`.
+
+### Whole scenes
+
+The same tool takes a scene, all in one unit of your choice: parts that are groups, other parts again, any 3D model node or
+terrain; copies (list, row, grid, ring, scatter) that can stand on another part; paths that vehicles ride with their wheels on
+the ramp; floating things; lamps (also inside a part), sun, sky, sea, haze, rain, camera moves, depth of field and finish. The
+answer says how big each part is and where it ended up, and warns about what looks wrong. It is all ordinary nodes. Ask for
+`handbook` page `scene` for every word and two full examples. To change a scene send only the difference:
+`{ "change": "last", "lights": { "lamp": { "brightness": 2 } } }` (or the path of the saved `.scene.json`). Limits: 200 parts,
+24 lamps, 512 KB. `edit_graph` can also draw the result (`picture`, `times`).
+
+Pictures need WebGPU on the computer the server runs on (over stdio). Without it everything else still works (sizes of
+terrain and model nodes are then estimated). One picture is drawn at a time, with a 60 second limit.
+
+## 3D shapes from text
+
+A 3D Modeler can build its shape from a few lines of text, a *recipe* (the language: `handbook` page `recipe`, or
+`rsmps model help`). The assistant tries the parts with `check_model`:
+
+```json
+{ "parts": { "frame": "r = slab (ellipse 52 40) 4 | cut (slab (ellipse 46 34) 8) | at 32 0 0\nr | mirror x | join (pipe 1.6 (path -9,7,0 0,11,0 9,7,0) 10)",
+             "lens": "slab (ellipse 45.6 33.6) 2 | at 32 0 0 | mirror x" },
+  "gaps": [["lens", "frame"]], "preview": "iso" }
+```
+
+and then builds the graph: one 3D Modeler per part, each with its own Material, all wired into one 3D Scene. Recipes use
+scene coordinates, so leave the parts unturned and unscaled:
+
+```json
+{ "nodes": [
+    { "id": "frame", "type": "modeler-3d", "params": { "startShape": "recipe", "recipe": "...", "rotX": 0, "rotY": 0, "objectScale": 1 } },
+    { "id": "lens",  "type": "modeler-3d", "params": { "startShape": "recipe", "recipe": "...", "rotX": 0, "rotY": 0, "objectScale": 1 } },
+    { "id": "metal", "type": "material" }, { "id": "glass", "type": "material" },
+    { "id": "scene", "type": "scene-3d" }, { "id": "out", "type": "image-out" } ],
+  "wires": [ "metal.material -> frame.material", "glass.material -> lens.material",
+             "frame.model -> scene.models", "lens.model -> scene.models", "scene.image -> out.image" ] }
+```
+
+## Options
+
+```
+rsmps mcp                       talk to one assistant on this computer (stdio, the default)
+rsmps mcp --app-url <url>       which copy of the app the links open (default https://gustafmos.github.io/rsmps/)
+rsmps mcp --http <port>         serve over HTTP instead (see below)
+```
+
+If you run the app yourself (`npm run dev`), use `--app-url http://localhost:5173/` so links open your copy.
+
+## Host it online (optional)
+
+`rsmps mcp --http 8787` serves the same tools at `http://127.0.0.1:8787/mcp` using the MCP "Streamable HTTP"
+transport, in stateless mode: every request is independent, so you can put several copies behind a load balancer.
+Use `--host 0.0.0.0` to listen on all addresses. It never reads or writes files (`save_to` is ignored), draws no pictures and has no
+sign-in of its own: put it behind your own HTTPS proxy and access control before exposing it to the internet.
+
+## For people who add things to the app
+
+The server keeps up by itself. A test (`src/mcp/coverage.test.ts`) runs every node and every template through the
+assistant's tools, so:
+
+- New nodes and templates appear automatically. If one cannot be described, built or shared, the test fails.
+- A new wire type or media kind needs one line of plain words in `src/mcp/tools.ts` (`SOCKET_WORDS` or
+  `ACCEPT_WORDS`), or the type check fails.
+- A new setting type must be handled in `checkParam` and `describeParam`, or the type check fails.
