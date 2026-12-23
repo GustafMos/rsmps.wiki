@@ -4,7 +4,7 @@ Finds a person in a video or your live camera and follows how they move, with no
 | --- | --- |
 | Family | Detect & Track |
 | Added in | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) (2026-12-05) |
-| Last updated | [0.80.0-beta.1](https://github.com/GustafMos/rsmps/releases/tag/v0.80.0-beta.1) (2026-12-07) |
+| Last updated | next beta |
 | Used in | 1 built-in template or preset |
 
 ## Known limitations

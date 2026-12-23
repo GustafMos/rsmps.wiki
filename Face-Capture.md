@@ -4,7 +4,7 @@ Finds a face in a video or your live camera and follows blinks, smiles, mouth, b
 | --- | --- |
 | Family | Detect & Track |
 | Added in | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) (2026-12-05) |
-| Last updated | [0.90.0-beta.46](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.46) (2026-12-22) |
+| Last updated | next beta |
 | Used in | 1 built-in template or preset |
 
 ## Known limitations
