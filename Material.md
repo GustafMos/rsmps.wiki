@@ -4,7 +4,7 @@ Gives a 3D object a surface look. Physical covers plastic, metal, glass, paint, 
 | --- | --- |
 | Family | Generate |
 | Added in | [0.6.0](https://github.com/GustafMos/rsmps/releases/tag/v0.6.0) (2026-11-16) |
-| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
+| Last updated | next beta |
 | Used in | 6 built-in templates and presets |
 
 ## Known limitations
@@ -85,6 +85,7 @@ A surface look for 3D nodes: a physical surface (color, metallic, roughness, gla
 - **Height does**: Bump only shades. Displacement moves the surface in a 3D Scene, so the outline and shadows follow. Both adds fine bump on top. Choices: Bump; Displacement; Both. Starts as Bump.
 - **Height level** _(advanced)_: Where mid grey sits, in scene units: 0 = on the shape, lower sinks the whole relief into it. Starts at 0. Goes from -0.2 to 0.2.
 - **Steepest slope** _(advanced)_: How steep the sides of the moved surface may be. Higher = crisper steps, but the pictures stretch more on the sides. Starts at 56 degrees. Goes from 30 to 85.
+- **Worn edges** _(advanced)_: Rounds and chips the sharp outer edges of a moved surface, as on old brick or stone. 0 = square edges. Starts at 0. Goes from 0 to 0.1.
 - **Normal strength** _(advanced)_: Starts at 1. Goes from 0 to 3.
 
 ## Wires in
