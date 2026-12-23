@@ -38,7 +38,7 @@
 
 | Node | What it does | Added | Updated |
 | --- | --- | --- | --- |
-| [3D Animal](https://github.com/GustafMos/rsmps/wiki/3D-Animal) | Shows a 3D cat or dog that walks on the spot, or copies the moves of a real animal in a video, your camera or… | [0.74.3](https://github.com/GustafMos/rsmps/releases/tag/v0.74.3) | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) |
+| [3D Animal](https://github.com/GustafMos/rsmps/wiki/3D-Animal) | Shows a 3D cat or dog that walks on the spot, or copies the moves of a real animal in a video, your camera or… | [0.74.3](https://github.com/GustafMos/rsmps/releases/tag/v0.74.3) | next beta |
 | [3D Array](https://github.com/GustafMos/rsmps/wiki/3D-Array) | Makes many copies of a 3D model (or of a flat picture) and places them in a grid, tunnel, ring or spiral. | [0.6.0](https://github.com/GustafMos/rsmps/releases/tag/v0.6.0) | [0.90.0-beta.53](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.53) |
 | [3D Boolean](https://github.com/GustafMos/rsmps/wiki/3D-Boolean) | Cuts one 3D object out of another, joins them into one, or keeps only where they overlap. The result is drawn… | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) |
 | [3D Camera](https://github.com/GustafMos/rsmps/wiki/3D-Camera) | A virtual camera for 3D Objects. Pick a lens and a viewpoint, wire its Camera output into a 3D Object, and… | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.90.0-beta.50](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.50) |

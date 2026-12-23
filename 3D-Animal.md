@@ -4,7 +4,7 @@ Shows a 3D cat or dog that walks on the spot, or copies the moves of a real anim
 | --- | --- |
 | Family | Generate |
 | Added in | [0.74.3](https://github.com/GustafMos/rsmps/releases/tag/v0.74.3) (2026-12-05) |
-| Last updated | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) (2026-12-22) |
+| Last updated | next beta |
 | Used in | 1 built-in template or preset |
 
 ## Known limitations
