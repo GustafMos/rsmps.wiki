@@ -4,7 +4,7 @@ Shows many frames of a clip at once as panes standing in 3D space, in a stack, r
 | --- | --- |
 | Family | Time |
 | Added in | [0.26.0](https://github.com/GustafMos/rsmps/releases/tag/v0.26.0) (2026-11-26) |
-| Last updated | next beta |
+| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
 | Used in | No built-in template yet |
 
 ## Known limitations

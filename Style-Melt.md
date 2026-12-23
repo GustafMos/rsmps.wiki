@@ -4,7 +4,7 @@ A transition where picture A is repainted in the texture and colours of picture 
 | --- | --- |
 | Family | Filter |
 | Added in | [0.17.0](https://github.com/GustafMos/rsmps/releases/tag/v0.17.0) (2026-11-20) |
-| Last updated | next beta |
+| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
 | Used in | No built-in template yet |
 
 ## Known limitations

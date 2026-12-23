@@ -4,7 +4,7 @@ The unsteadiness of film in a camera or projector: slow drift, a small jump ever
 | --- | --- |
 | Family | Stylize |
 | Added in | [0.11.0](https://github.com/GustafMos/rsmps/releases/tag/v0.11.0) (2026-11-19) |
-| Last updated | next beta |
+| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
 | Used in | 3 built-in templates and presets |
 
 ## Known limitations

@@ -4,7 +4,7 @@ Lays a scanned texture, such as paper, tape or pencil shading, over the picture,
 | --- | --- |
 | Family | Stylize |
 | Added in | [0.6.0](https://github.com/GustafMos/rsmps/releases/tag/v0.6.0) (2026-11-16) |
-| Last updated | next beta |
+| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
 | Used in | No built-in template yet |
 
 ## Known limitations

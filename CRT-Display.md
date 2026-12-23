@@ -4,7 +4,7 @@ Makes the picture look like an old tube television or arcade monitor: scan lines
 | --- | --- |
 | Family | Stylize |
 | Added in | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) (2026-11-16) |
-| Last updated | next beta |
+| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
 | Used in | 4 built-in templates and presets |
 
 ## Known limitations

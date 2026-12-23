@@ -4,7 +4,7 @@ Out-of-focus blur with a real camera look: the blur is a disc or polygon (bokeh)
 | --- | --- |
 | Family | Filter |
 | Added in | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) (2026-11-16) |
-| Last updated | next beta |
+| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
 | Used in | 1 built-in template or preset |
 
 ## Known limitations

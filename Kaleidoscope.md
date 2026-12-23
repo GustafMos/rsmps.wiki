@@ -4,7 +4,7 @@ Folds a picture into mirrored wedges or tiles, wraps it around a point, or turns
 | --- | --- |
 | Family | Transform |
 | Added in | [0.6.0](https://github.com/GustafMos/rsmps/releases/tag/v0.6.0) (2026-11-16) |
-| Last updated | next beta |
+| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
 | Used in | 1 built-in template or preset |
 
 ## Known limitations

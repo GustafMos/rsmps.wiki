@@ -4,7 +4,7 @@ Mixes two materials: by a slider, by a picture, or by the shape of the model. Ru
 | --- | --- |
 | Family | Generate |
 | Added in | [0.90.0-beta.53](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.53) (2026-12-22) |
-| Last updated | next beta |
+| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
 | Used in | 1 built-in template or preset |
 
 ## Known limitations

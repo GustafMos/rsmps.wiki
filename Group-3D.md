@@ -4,7 +4,7 @@ Makes several 3D Models behave as one: one Move, Rotate and Size for all of them
 | --- | --- |
 | Family | Generate |
 | Added in | [0.90.0-beta.50](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.50) (2026-12-22) |
-| Last updated | next beta |
+| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
 | Used in | 1 built-in template or preset |
 
 ## Known limitations

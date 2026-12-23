@@ -4,7 +4,7 @@ Covers the surface of a 3D model with many small copies of a thing, like sprinkl
 | --- | --- |
 | Family | Generate |
 | Added in | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) (2026-12-05) |
-| Last updated | next beta |
+| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
 | Used in | 2 built-in templates and presets |
 
 ## Known limitations

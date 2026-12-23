@@ -4,7 +4,7 @@ Builds a full terrain tileset from five source pieces drawn in a row: the 47-til
 | --- | --- |
 | Family | Pixel Art |
 | Added in | [0.7.0](https://github.com/GustafMos/rsmps/releases/tag/v0.7.0) (2026-11-17) |
-| Last updated | next beta |
+| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
 | Used in | No built-in template yet |
 
 ## Known limitations

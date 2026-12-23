@@ -3,8 +3,8 @@ Grows ivy over a 3D model. It shows on an example block until you wire your own 
 | | |
 | --- | --- |
 | Family | Generate |
-| Added in | next beta |
-| Last updated | next beta |
+| Added in | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
+| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
 | Used in | 1 built-in template or preset |
 
 ## Known limitations

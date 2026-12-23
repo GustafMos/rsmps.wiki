@@ -3,8 +3,8 @@ Finds the worn, dirty or mossy places of a 3D model from its shape. The picture 
 | | |
 | --- | --- |
 | Family | Generate |
-| Added in | next beta |
-| Last updated | next beta |
+| Added in | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
+| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
 | Used in | 1 built-in template or preset |
 
 ## Known limitations

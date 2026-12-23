@@ -4,7 +4,7 @@ Builds a 3D scene from up to 8 simple shapes that blend smoothly into each other
 | --- | --- |
 | Family | Generate |
 | Added in | [0.6.0](https://github.com/GustafMos/rsmps/releases/tag/v0.6.0) (2026-11-16) |
-| Last updated | next beta |
+| Last updated | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) (2026-12-23) |
 | Used in | No built-in template yet |
 
 ## Known limitations
