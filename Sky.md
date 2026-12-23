@@ -4,7 +4,7 @@ Gives a 3D Scene a sky to be lit by: soft light from all around, reflections on 
 | --- | --- |
 | Family | Generate |
 | Added in | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) (2026-12-05) |
-| Last updated | [0.90.0-beta.54](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.54) (2026-12-23) |
+| Last updated | next beta |
 | Used in | 5 built-in templates and presets |
 
 ## Known limitations
