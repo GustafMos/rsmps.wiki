@@ -4,7 +4,7 @@ Images and videos to process. Add many files: the graph runs once per file when 
 | --- | --- |
 | Family | Input |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
-| Last updated | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) (2026-11-16) |
+| Last updated | next beta |
 | Used in | 11 built-in templates and presets |
 
 ## Known limitations
