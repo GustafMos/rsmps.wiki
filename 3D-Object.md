@@ -4,8 +4,8 @@ A lit 3D object with a transparent background. A camera only affects the objects
 | --- | --- |
 | Family | Generate |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
-| Last updated | [0.90.0-beta.53](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.53) (2026-12-22) |
-| Used in | 17 built-in templates and presets |
+| Last updated | next beta |
+| Used in | 19 built-in templates and presets |
 
 ## Known limitations
 

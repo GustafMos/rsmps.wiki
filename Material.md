@@ -5,7 +5,7 @@ Gives a 3D object a surface look. Physical covers plastic, metal, glass, paint, 
 | Family | Generate |
 | Added in | [0.6.0](https://github.com/GustafMos/rsmps/releases/tag/v0.6.0) (2026-11-16) |
 | Last updated | next beta |
-| Used in | 4 built-in templates and presets |
+| Used in | 6 built-in templates and presets |
 
 ## Known limitations
 
@@ -112,5 +112,5 @@ A surface look for 3D nodes: a physical surface (color, metallic, roughness, gla
 These templates use it. Open one and press play.
 
 - **Projector Camera: map a box** (template): Light a real box from its 3D model. Select the Projector Camera, tap 6 corners in Pick, switch to Aim and drag each cross onto the real corner.
-- **Donut with sprinkles** (template): A lumpy dough ring with pink icing, sprinkles on top, a plate, soft studio light and a blurred background. Change the colors and counts.
-- **Goggles in the rain** (template): Round goggles with frosted glass, a black frame and metal arms, with rain falling on them. Press play. Change the Materials, or the recipe on any 3D Modeler.
+- **Worn and mossy** (template): A stone block with moss and small leaves on top and dirt in its corners, placed by its shape. Change the shape on the 3D Modeler and the moss follows.
+- **Ivy on a wall** (template): Ivy creeping over a stone wall with a window. Animate Growth to watch it spread, or change the wall: the ivy finds its way over the new shape.

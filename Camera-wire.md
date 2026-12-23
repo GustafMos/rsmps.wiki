@@ -25,7 +25,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Marker Camera](https://github.com/GustafMos/rsmps/wiki/Marker-Camera)
 - [Camera Tracker](https://github.com/GustafMos/rsmps/wiki/Camera-Tracker)
 
-## Nodes that take camera (78)
+## Nodes that take camera (80)
 
 - [Copies Along Path](https://github.com/GustafMos/rsmps/wiki/Copies-Along-Path)
 - [3D Path](https://github.com/GustafMos/rsmps/wiki/3D-Path)
@@ -53,6 +53,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Camera Cut](https://github.com/GustafMos/rsmps/wiki/Camera-Cut)
 - [Cape](https://github.com/GustafMos/rsmps/wiki/Cape)
 - [3D Character](https://github.com/GustafMos/rsmps/wiki/3D-Character)
+- [Climbing Plant](https://github.com/GustafMos/rsmps/wiki/Climbing-Plant)
 - [Cloth](https://github.com/GustafMos/rsmps/wiki/Cloth)
 - [Coating](https://github.com/GustafMos/rsmps/wiki/Coating)
 - [Drip Trail](https://github.com/GustafMos/rsmps/wiki/Drip-Trail)
@@ -75,6 +76,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Gaussian Splat](https://github.com/GustafMos/rsmps/wiki/Gaussian-Splat)
 - [Splat from Video](https://github.com/GustafMos/rsmps/wiki/Splat-from-Video)
 - [Draw Track](https://github.com/GustafMos/rsmps/wiki/Draw-Track)
+- [Wear Mask](https://github.com/GustafMos/rsmps/wiki/Wear-Mask)
 - [Phone Link](https://github.com/GustafMos/rsmps/wiki/Phone-Link)
 - [3D Scan](https://github.com/GustafMos/rsmps/wiki/3D-Scan)
 - [Walk Controls](https://github.com/GustafMos/rsmps/wiki/Walk-Controls)

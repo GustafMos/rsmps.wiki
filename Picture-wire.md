@@ -10,7 +10,7 @@ Most nodes in RSMPS pass pictures along. A mask also fits where a picture is wan
 
 A wire joins an output to an input of the same type. Sockets are colored by type, and the app refuses a wire that does not fit.
 
-## Nodes that make picture (335)
+## Nodes that make picture (337)
 
 - [MIDI to Points](https://github.com/GustafMos/rsmps/wiki/MIDI-to-Points)
 - [Oscilloscope](https://github.com/GustafMos/rsmps/wiki/Oscilloscope)
@@ -121,6 +121,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Cape](https://github.com/GustafMos/rsmps/wiki/Cape)
 - [Cells](https://github.com/GustafMos/rsmps/wiki/Cells)
 - [3D Character](https://github.com/GustafMos/rsmps/wiki/3D-Character)
+- [Climbing Plant](https://github.com/GustafMos/rsmps/wiki/Climbing-Plant)
 - [Cloth](https://github.com/GustafMos/rsmps/wiki/Cloth)
 - [Coating](https://github.com/GustafMos/rsmps/wiki/Coating)
 - [Draw](https://github.com/GustafMos/rsmps/wiki/Draw)
@@ -165,6 +166,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Texture Weave](https://github.com/GustafMos/rsmps/wiki/Texture-Weave)
 - [Draw Track](https://github.com/GustafMos/rsmps/wiki/Draw-Track)
 - [Voronoi](https://github.com/GustafMos/rsmps/wiki/Voronoi)
+- [Wear Mask](https://github.com/GustafMos/rsmps/wiki/Wear-Mask)
 - [Camera In](https://github.com/GustafMos/rsmps/wiki/Camera-In)
 - [Crowd Cameras](https://github.com/GustafMos/rsmps/wiki/Crowd-Cameras)
 - [Media In](https://github.com/GustafMos/rsmps/wiki/Media-In)

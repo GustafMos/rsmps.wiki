@@ -5,7 +5,7 @@ A virtual camera for 3D Objects. Pick a lens and a viewpoint, wire its Camera ou
 | Family | Generate |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
 | Last updated | [0.90.0-beta.50](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.50) (2026-12-22) |
-| Used in | 14 built-in templates and presets |
+| Used in | 16 built-in templates and presets |
 
 ## Known limitations
 
@@ -70,4 +70,4 @@ These templates use it. Open one and press play.
 
 - **Crumbling Statue** (template): A stone figure made of points stands for a second, then crumbles into a pile of sand. Swap the figure for any 3D object.
 - **Bead Ball** (template): A ball of shiny beads drops, bounces and wobbles like jelly. Change Stiffness on Bouncy jelly.
-- **Donut with sprinkles** (template): A lumpy dough ring with pink icing, sprinkles on top, a plate, soft studio light and a blurred background. Change the colors and counts.
+- **Worn and mossy** (template): A stone block with moss and small leaves on top and dirt in its corners, placed by its shape. Change the shape on the 3D Modeler and the moss follows.

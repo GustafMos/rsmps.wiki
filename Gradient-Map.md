@@ -5,7 +5,7 @@ Recolors the image by mapping its brightness through a palette: darkest pixels t
 | Family | Color |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
 | Last updated | [0.90.0-beta.14](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.14) (2026-12-12) |
-| Used in | 5 built-in templates and presets |
+| Used in | 6 built-in templates and presets |
 
 ## Known limitations
 
@@ -59,4 +59,4 @@ These templates use it. Open one and press play.
 
 - **Melting Sun** (template): A glowing sun drips and melts into a warm, fading trail. Loops exactly. Swap the sun for your own picture.
 - **Glow Blobs** (template): Your clip melted into soft bright cyan shapes on near-black, with a strong blue glow, fine scan lines and a thin frame. Change Blob size to taste.
-- **One-page site** (template): A website with a moving cover, a heading, a few words and a button. Change the words, then press Export website.
+- **Ivy on a wall** (template): Ivy creeping over a stone wall with a window. Animate Growth to watch it spread, or change the wall: the ivy finds its way over the new shape.

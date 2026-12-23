@@ -5,7 +5,7 @@ Draws several 3D models together, in one picture, as real 3D: a model in front h
 | Family | Generate |
 | Added in | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) (2026-12-05) |
 | Last updated | next beta |
-| Used in | 9 built-in templates and presets |
+| Used in | 11 built-in templates and presets |
 
 ## Known limitations
 

@@ -8,7 +8,7 @@ A real 3D model made of meshes.
 
 A wire joins an output to an input of the same type. Sockets are colored by type, and the app refuses a wire that does not fit.
 
-## Nodes that make 3d model (41)
+## Nodes that make 3d model (42)
 
 - [Copies Along Path](https://github.com/GustafMos/rsmps/wiki/Copies-Along-Path)
 - [Tube Along Path](https://github.com/GustafMos/rsmps/wiki/Tube-Along-Path)
@@ -26,6 +26,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [3D Animal](https://github.com/GustafMos/rsmps/wiki/3D-Animal)
 - [Cape](https://github.com/GustafMos/rsmps/wiki/Cape)
 - [3D Character](https://github.com/GustafMos/rsmps/wiki/3D-Character)
+- [Climbing Plant](https://github.com/GustafMos/rsmps/wiki/Climbing-Plant)
 - [Cloth](https://github.com/GustafMos/rsmps/wiki/Cloth)
 - [Coating](https://github.com/GustafMos/rsmps/wiki/Coating)
 - [Drip Trail](https://github.com/GustafMos/rsmps/wiki/Drip-Trail)
@@ -52,7 +53,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Surface from Points](https://github.com/GustafMos/rsmps/wiki/Surface-from-Points)
 - [Mesh Warp 3D](https://github.com/GustafMos/rsmps/wiki/Mesh-Warp-3D)
 
-## Nodes that take 3d model (33)
+## Nodes that take 3d model (35)
 
 - [Copies Along Path](https://github.com/GustafMos/rsmps/wiki/Copies-Along-Path)
 - [Explosion 3D](https://github.com/GustafMos/rsmps/wiki/Explosion-3D)
@@ -64,6 +65,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [3D Array](https://github.com/GustafMos/rsmps/wiki/3D-Array)
 - [Cape](https://github.com/GustafMos/rsmps/wiki/Cape)
 - [3D Character](https://github.com/GustafMos/rsmps/wiki/3D-Character)
+- [Climbing Plant](https://github.com/GustafMos/rsmps/wiki/Climbing-Plant)
 - [Cloth](https://github.com/GustafMos/rsmps/wiki/Cloth)
 - [Coating](https://github.com/GustafMos/rsmps/wiki/Coating)
 - [Drip Trail](https://github.com/GustafMos/rsmps/wiki/Drip-Trail)
@@ -73,6 +75,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Projector Camera](https://github.com/GustafMos/rsmps/wiki/Projector-Camera)
 - [Scatter on Surface](https://github.com/GustafMos/rsmps/wiki/Scatter-on-Surface)
 - [3D Scene](https://github.com/GustafMos/rsmps/wiki/3D-Scene)
+- [Wear Mask](https://github.com/GustafMos/rsmps/wiki/Wear-Mask)
 - [Relight](https://github.com/GustafMos/rsmps/wiki/Relight)
 - [Group 3D](https://github.com/GustafMos/rsmps/wiki/Group-3D)
 - [Jelly 3D](https://github.com/GustafMos/rsmps/wiki/Jelly-3D)

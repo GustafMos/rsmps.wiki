@@ -15,6 +15,7 @@ Every wire carries one kind of thing. A wire only joins an output and an input o
 - [3D shape (SDF) wire](https://github.com/GustafMos/rsmps/wiki/3D-shape-SDF-wire): A solid 3D shape made from math (it can be combined and carved).
 - [Water wire](https://github.com/GustafMos/rsmps/wiki/Water-wire): A water surface: its level, waves and tint.
 - [Blast wire](https://github.com/GustafMos/rsmps/wiki/Blast-wire): An explosion: where and when it goes off, how big and how hard it pushes.
+- [Surface mask wire](https://github.com/GustafMos/rsmps/wiki/Surface-mask-wire): Which places of a 3D model are worn, dirty or overgrown (edges, corners, tops), worked out from its shape on whatever model it reaches.
 - [Web page wire](https://github.com/GustafMos/rsmps/wiki/Web-page-wire): A web page, from a Page node (wire it into another Page to make it a sub page).
 - [Plane (tracked surface) wire](https://github.com/GustafMos/rsmps/wiki/Plane-tracked-surface-wire): Where a flat surface (a screen, a wall) is in a video frame, from Planar Track.
 - [Sound wire](https://github.com/GustafMos/rsmps/wiki/Sound-wire): Sound.

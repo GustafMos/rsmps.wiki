@@ -5,7 +5,7 @@ Makes several 3D Models behave as one: one Move, Rotate and Size for all of them
 | Family | Generate |
 | Added in | [0.90.0-beta.50](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.50) (2026-12-22) |
 | Last updated | next beta |
-| Used in | No built-in template yet |
+| Used in | 1 built-in template or preset |
 
 ## Known limitations
 
@@ -86,3 +86,9 @@ Joins 3D Models into one thing: move, turn, size or spin them together, ride the
 - [Follow Path](https://github.com/GustafMos/rsmps/wiki/Follow-Path)
 - [3D Scene](https://github.com/GustafMos/rsmps/wiki/3D-Scene)
 - [3D Modeler](https://github.com/GustafMos/rsmps/wiki/3D-Modeler)
+
+## See it working
+
+These templates use it. Open one and press play.
+
+- **Ivy on a wall** (template): Ivy creeping over a stone wall with a window. Animate Growth to watch it spread, or change the wall: the ivy finds its way over the new shape.

@@ -4,8 +4,8 @@ Covers the surface of a 3D model with many small copies of a thing, like sprinkl
 | --- | --- |
 | Family | Generate |
 | Added in | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) (2026-12-05) |
-| Last updated | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) (2026-12-22) |
-| Used in | 1 built-in template or preset |
+| Last updated | next beta |
+| Used in | 2 built-in templates and presets |
 
 ## Known limitations
 
@@ -14,8 +14,8 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 ## How to use
 
 1. Wire the 3D Model output of your model (for example a 3D Object) into Surface.
-2. Optional: wire your own small 3D object into Things to scatter. Without one you get colorful sprinkles. Wire a Palette into Colors to pick the colors.
-3. Wire several things to mix them (for example trees and rocks): each copy picks one at random. A Tree with Variants gives a different tree on each copy.
+2. Optional: wire your own 3D object (or several, mixed at random) into Things to scatter. A Palette in Colors picks the colors.
+3. Optional: wire a Wear Mask or a painted mask into Where: copies grow only where it is white (moss in corners, barnacles near the ground).
 4. Change How many, Size, Lie flat / Stand up, and Only on top (1 = only the upward facing parts). Seed gives a different random layout. The copies turn with the surface; Top is, under advanced, can keep the top facing straight up. Wire this node's 3D Model output into the same 3D Scene as the surface, so both are drawn together.
 
 ## Needs to be wired
@@ -24,7 +24,7 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 
 ## In more detail
 
-Puts many copies of a small 3D object onto the surface of a 3D model: sprinkles on icing, pebbles on a rock, flowers on a hill. Wire several objects to mix them, or a Tree with Variants for different trees. Without your own object it scatters tiny colorful sprinkles.
+Puts many copies of a small 3D object onto the surface of a 3D model: sprinkles on icing, pebbles on a rock, flowers on a hill. Wire several objects to mix them, or a Tree with Variants for different trees. Without your own object it scatters tiny colorful sprinkles. Where takes a Wear Mask or a painted mask: copies grow only where it is white.
 
 ## Settings
 
@@ -44,6 +44,7 @@ Puts many copies of a small 3D object onto the surface of a 3D model: sprinkles 
 - [Surface](https://github.com/GustafMos/rsmps/wiki/3D-model-wire) _(needed)_: A real 3D model made of meshes.
 - [Things to scatter](https://github.com/GustafMos/rsmps/wiki/3D-model-wire) _(optional)_: A real 3D model made of meshes. Takes several wires.
 - [Colors](https://github.com/GustafMos/rsmps/wiki/Color-list-wire) _(optional)_: A list of colors.
+- [Where](https://github.com/GustafMos/rsmps/wiki/Surface-mask-wire) _(optional)_: Which places of a 3D model are worn, dirty or overgrown (edges, corners, tops), worked out from its shape on whatever model it reaches.
 - [Camera](https://github.com/GustafMos/rsmps/wiki/Camera-wire) _(optional)_: A 3D camera: the point of view, field of view and what it carries with it.
 
 ## Wires out
@@ -61,4 +62,5 @@ Puts many copies of a small 3D object onto the surface of a 3D model: sprinkles 
 
 These templates use it. Open one and press play.
 
+- **Worn and mossy** (template): A stone block with moss and small leaves on top and dirt in its corners, placed by its shape. Change the shape on the 3D Modeler and the moss follows.
 - **Donut with sprinkles** (template): A lumpy dough ring with pink icing, sprinkles on top, a plate, soft studio light and a blurred background. Change the colors and counts.

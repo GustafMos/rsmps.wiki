@@ -5,7 +5,7 @@ Seamless tiles. Image is their height (tiles high, gaps low), Tiles is white on 
 | Family | Generate |
 | Added in | [0.90.0-beta.53](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.53) (2026-12-22) |
 | Last updated | [0.90.0-beta.53](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.53) (2026-12-22) |
-| Used in | No built-in template yet |
+| Used in | 1 built-in template or preset |
 
 ## Known limitations
 
@@ -51,3 +51,9 @@ Nothing goes in: this node makes its result by itself.
 - [Texture Noise](https://github.com/GustafMos/rsmps/wiki/Texture-Noise)
 - [Gradient Map](https://github.com/GustafMos/rsmps/wiki/Gradient-Map)
 - [Normal Map](https://github.com/GustafMos/rsmps/wiki/Normal-Map)
+
+## See it working
+
+These templates use it. Open one and press play.
+
+- **Ivy on a wall** (template): Ivy creeping over a stone wall with a window. Animate Growth to watch it spread, or change the wall: the ivy finds its way over the new shape.
