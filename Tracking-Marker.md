@@ -35,6 +35,10 @@ The black and white square that Marker Camera looks for. Show it full screen on 
 
 - [Image](https://github.com/GustafMos/rsmps/wiki/Picture-wire): A picture (one frame of a picture or video).
 
+## Connect next
+
+- [Nested Rooms](https://github.com/GustafMos/rsmps/wiki/Nested-Rooms)
+
 ## See it working
 
 These templates use it. Open one and press play.

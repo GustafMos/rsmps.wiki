@@ -17,6 +17,7 @@ Every wire carries one kind of thing. A wire only joins an output and an input o
 - [Blast wire](https://github.com/GustafMos/rsmps/wiki/Blast-wire): An explosion: where and when it goes off, how big and how hard it pushes.
 - [Surface mask wire](https://github.com/GustafMos/rsmps/wiki/Surface-mask-wire): Which places of a 3D model are worn, dirty or overgrown (edges, corners, tops), worked out from its shape on whatever model it reaches.
 - [Web page wire](https://github.com/GustafMos/rsmps/wiki/Web-page-wire): A web page, from a Page node (wire it into another Page to make it a sub page).
+- [Room wire](https://github.com/GustafMos/rsmps/wiki/Room-wire): One room as settings, from a Room Set (wire it into Nested Rooms).
 - [Plane (tracked surface) wire](https://github.com/GustafMos/rsmps/wiki/Plane-tracked-surface-wire): Where a flat surface (a screen, a wall) is in a video frame, from Planar Track.
 - [Sound wire](https://github.com/GustafMos/rsmps/wiki/Sound-wire): Sound.
 - [Notes (MIDI) wire](https://github.com/GustafMos/rsmps/wiki/Notes-MIDI-wire): Musical notes (MIDI).

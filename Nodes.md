@@ -35,7 +35,7 @@
 </details>
 
 <details>
-<summary>Generate (78)</summary>
+<summary>Generate (80)</summary>
 
 | Node | What it does | Added | Updated |
 | --- | --- | --- | --- |
@@ -86,6 +86,7 @@
 | [Mix Material](https://github.com/GustafMos/rsmps/wiki/Mix-Material) | Mixes two materials: by a slider, by a picture, or by the shape of the model. Rust on steel, moss on brick,… | [0.90.0-beta.53](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.53) | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) |
 | [Model Array](https://github.com/GustafMos/rsmps/wiki/Model-Array) | Puts many copies of a 3D model in a row, grid, ring, scatter or list. With a surface wired, each copy stands… | [0.90.0-beta.50](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.50) | [0.90.0-beta.52](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.52) |
 | [Model Part](https://github.com/GustafMos/rsmps/wiki/Model-Part) | Takes one part out of a 3D model so you can move, turn or resize only that part. The rest of the model stays… | [0.90.0-beta.17](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.17) | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) |
+| [Nested Rooms](https://github.com/GustafMos/rsmps/wiki/Nested-Rooms) | Flies you through rooms that sit inside each other’s screens, for ever. | next beta | next beta |
 | [Noise](https://github.com/GustafMos/rsmps/wiki/Noise) | Fractal noise texture. Animates and loops seamlessly over the project duration. | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) |
 | [Noise Deform 3D](https://github.com/GustafMos/rsmps/wiki/Noise-Deform-3D) | Pushes the surface of a 3D Model in and out in a random, natural way, so a perfect shape looks hand-made. | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.74.1](https://github.com/GustafMos/rsmps/releases/tag/v0.74.1) |
 | [Oscilloscope](https://github.com/GustafMos/rsmps/wiki/Oscilloscope) | Draws the sound you wire in as a glowing picture that moves with it, and gives the wave out as a thin strip… | [0.14.0](https://github.com/GustafMos/rsmps/releases/tag/v0.14.0) | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) |
@@ -96,6 +97,7 @@
 | [Ragdoll](https://github.com/GustafMos/rsmps/wiki/Ragdoll) | Makes a 3D Character go limp at a moment you choose and fall to the floor, optionally knocked by a hit. | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) |
 | [Reaction Diffusion](https://github.com/GustafMos/rsmps/wiki/Reaction-Diffusion) | Living patterns like leopard spots, zebra stripes, coral and fingerprints, slowly morphing. Wire a picture in… | [0.16.0](https://github.com/GustafMos/rsmps/releases/tag/v0.16.0) | [0.16.0](https://github.com/GustafMos/rsmps/releases/tag/v0.16.0) |
 | [Repeat 3D](https://github.com/GustafMos/rsmps/wiki/Repeat-3D) | Copies a 3D shape in a row, a grid or a block. | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) |
+| [Room Set](https://github.com/GustafMos/rsmps/wiki/Room-Set) | Builds one room with a screen in its back wall, to fly into. | next beta | next beta |
 | [Scatter on Surface](https://github.com/GustafMos/rsmps/wiki/Scatter-on-Surface) | Covers the surface of a 3D model with many small copies of a thing, like sprinkles on a donut. | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) |
 | [Sculpt 3D](https://github.com/GustafMos/rsmps/wiki/Sculpt-3D) | Lets you shape a 3D Model like clay by dragging on the picture. Every stroke is saved, so you can undo it or… | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.74.1](https://github.com/GustafMos/rsmps/releases/tag/v0.74.1) |
 | [SDF 3D](https://github.com/GustafMos/rsmps/wiki/SDF-3D) | Builds a 3D scene from up to 8 simple shapes that blend smoothly into each other: blobs, morphs, twists and… | [0.6.0](https://github.com/GustafMos/rsmps/releases/tag/v0.6.0) | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) |

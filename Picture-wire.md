@@ -10,7 +10,7 @@ Most nodes in RSMPS pass pictures along. A mask also fits where a picture is wan
 
 A wire joins an output to an input of the same type. Sockets are colored by type, and the app refuses a wire that does not fit.
 
-## Nodes that make picture (345)
+## Nodes that make picture (347)
 
 - [MIDI to Points](https://github.com/GustafMos/rsmps/wiki/MIDI-to-Points)
 - [Oscilloscope](https://github.com/GustafMos/rsmps/wiki/Oscilloscope)
@@ -143,6 +143,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Mandelbulb](https://github.com/GustafMos/rsmps/wiki/Mandelbulb)
 - [Tracking Marker](https://github.com/GustafMos/rsmps/wiki/Tracking-Marker)
 - [3D Modeler](https://github.com/GustafMos/rsmps/wiki/3D-Modeler)
+- [Nested Rooms](https://github.com/GustafMos/rsmps/wiki/Nested-Rooms)
 - [Noise](https://github.com/GustafMos/rsmps/wiki/Noise)
 - [3D Object](https://github.com/GustafMos/rsmps/wiki/3D-Object)
 - [Particles](https://github.com/GustafMos/rsmps/wiki/Particles)
@@ -154,6 +155,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Race Track](https://github.com/GustafMos/rsmps/wiki/Race-Track)
 - [Ragdoll](https://github.com/GustafMos/rsmps/wiki/Ragdoll)
 - [Reaction Diffusion](https://github.com/GustafMos/rsmps/wiki/Reaction-Diffusion)
+- [Room Set](https://github.com/GustafMos/rsmps/wiki/Room-Set)
 - [Scatter on Surface](https://github.com/GustafMos/rsmps/wiki/Scatter-on-Surface)
 - [3D Scene](https://github.com/GustafMos/rsmps/wiki/3D-Scene)
 - [Score Text](https://github.com/GustafMos/rsmps/wiki/Score-Text)
