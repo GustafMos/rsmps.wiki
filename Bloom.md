@@ -4,7 +4,7 @@ Makes bright areas glow by blurring them and adding the light back on top.
 | --- | --- |
 | Family | Filter |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
-| Last updated | [0.90.0-beta.16](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.16) (2026-12-14) |
+| Last updated | next beta |
 | Used in | 11 built-in templates and presets |
 
 ## Known limitations
