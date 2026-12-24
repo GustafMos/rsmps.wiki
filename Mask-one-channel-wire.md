@@ -64,7 +64,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Regions To Mask](https://github.com/GustafMos/rsmps/wiki/Regions-To-Mask)
 - [Match Move](https://github.com/GustafMos/rsmps/wiki/Match-Move)
 
-## Nodes that take mask (one channel) (141)
+## Nodes that take mask (one channel) (143)
 
 - [Bit Crush](https://github.com/GustafMos/rsmps/wiki/Bit-Crush)
 - [Channels](https://github.com/GustafMos/rsmps/wiki/Channels)
@@ -117,10 +117,12 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Interlace](https://github.com/GustafMos/rsmps/wiki/Interlace)
 - [Defocus](https://github.com/GustafMos/rsmps/wiki/Defocus)
 - [Lens Distortion](https://github.com/GustafMos/rsmps/wiki/Lens-Distortion)
+- [Light Shafts](https://github.com/GustafMos/rsmps/wiki/Light-Shafts)
 - [Line Art](https://github.com/GustafMos/rsmps/wiki/Line-Art)
 - [Line Displacement](https://github.com/GustafMos/rsmps/wiki/Line-Displacement)
 - [Liquid Warp](https://github.com/GustafMos/rsmps/wiki/Liquid-Warp)
 - [PAL Decode](https://github.com/GustafMos/rsmps/wiki/PAL-Decode)
+- [Particle Reveal](https://github.com/GustafMos/rsmps/wiki/Particle-Reveal)
 - [Pixel Reveal](https://github.com/GustafMos/rsmps/wiki/Pixel-Reveal)
 - [Pixel Sort](https://github.com/GustafMos/rsmps/wiki/Pixel-Sort)
 - [RGB Delay](https://github.com/GustafMos/rsmps/wiki/RGB-Delay)

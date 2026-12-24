@@ -5,7 +5,7 @@ Fills the frame with a blend through your color stops. A stop can also be a pict
 | Family | Generate |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
 | Last updated | [0.80.0-beta.5](https://github.com/GustafMos/rsmps/releases/tag/v0.80.0-beta.5) (2026-12-08) |
-| Used in | 46 built-in templates and presets |
+| Used in | 47 built-in templates and presets |
 
 ## Known limitations
 

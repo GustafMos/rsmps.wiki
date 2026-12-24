@@ -5,7 +5,7 @@ Draw an animation as a curve with keyframes: steps, straight lines, smooth splin
 | Family | Math & Utility |
 | Added in | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) (2026-11-16) |
 | Last updated | [0.90.0-beta.13](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.13) (2026-12-12) |
-| Used in | 1 built-in template or preset |
+| Used in | 2 built-in templates and presets |
 
 ## Known limitations
 
@@ -63,4 +63,5 @@ Draw an animation as a curve with keyframes: steps, straight lines, smooth splin
 
 These templates use it. Open one and press play.
 
+- **Picture from cloud** (template): A colorful orb gathers out of soft cloud over a dark sky, rests, and drifts apart again. Put your picture in its place.
 - **Hand-drawn title** (template): A handwritten word that draws itself over a soft background, then holds. Draw your own on The word; Writing speed sets the timing.

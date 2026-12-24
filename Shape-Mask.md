@@ -5,7 +5,7 @@ A rectangle or ellipse mask with rotation, rounded corners and a feathered edge.
 | Family | Mask |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
 | Last updated | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
-| Used in | 1 built-in template or preset |
+| Used in | 2 built-in templates and presets |
 
 ## Known limitations
 
@@ -46,3 +46,4 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 These templates use it. Open one and press play.
 
 - **Paint out a passer-by** (template): Something crosses a wall and Paint Out removes it, using what other frames show there. Click the Before node to see it with the ball. Swap in your video and a mask that moves with the thing.
+- **Picture from cloud** (template): A colorful orb gathers out of soft cloud over a dark sky, rests, and drifts apart again. Put your picture in its place.

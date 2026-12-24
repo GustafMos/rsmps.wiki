@@ -10,7 +10,7 @@ Wire a number into the small socket beside a setting to make that setting follow
 
 A wire joins an output to an input of the same type. Sockets are colored by type, and the app refuses a wire that does not fit.
 
-## Nodes that make number (56)
+## Nodes that make number (57)
 
 - [Envelope Follower](https://github.com/GustafMos/rsmps/wiki/Envelope-Follower)
 - [Beat Detector](https://github.com/GustafMos/rsmps/wiki/Beat-Detector)
@@ -68,8 +68,9 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Media Timeline](https://github.com/GustafMos/rsmps/wiki/Media-Timeline)
 - [Marker Camera](https://github.com/GustafMos/rsmps/wiki/Marker-Camera)
 - [Region Info](https://github.com/GustafMos/rsmps/wiki/Region-Info)
+- [Page Input](https://github.com/GustafMos/rsmps/wiki/Page-Input)
 
-## Nodes that take number (19)
+## Nodes that take number (20)
 
 - [Draw Arena](https://github.com/GustafMos/rsmps/wiki/Draw-Arena)
 - [Arena Walker](https://github.com/GustafMos/rsmps/wiki/Arena-Walker)
@@ -78,6 +79,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Health](https://github.com/GustafMos/rsmps/wiki/Health)
 - [Horde](https://github.com/GustafMos/rsmps/wiki/Horde)
 - [Voxel World](https://github.com/GustafMos/rsmps/wiki/Voxel-World)
+- [Inflated Text](https://github.com/GustafMos/rsmps/wiki/Inflated-Text)
 - [Physics](https://github.com/GustafMos/rsmps/wiki/Physics)
 - [Ragdoll](https://github.com/GustafMos/rsmps/wiki/Ragdoll)
 - [Platformer](https://github.com/GustafMos/rsmps/wiki/Platformer)

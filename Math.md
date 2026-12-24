@@ -5,7 +5,7 @@ Calculate with numbers: add, multiply, round, sine and more. Both inputs can be 
 | Family | Math & Utility |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
 | Last updated | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
-| Used in | 2 built-in templates and presets |
+| Used in | 5 built-in templates and presets |
 
 ## Known limitations
 
@@ -41,3 +41,5 @@ Nothing goes in: this node makes its result by itself.
 These templates use it. Open one and press play.
 
 - **Build your own glitch** (template): A glitch made from small parts: split the colors, tear rows, pixelate patches, and let random bursts switch it on and off. Follow the numbers 1 to 5.
+- **Fall through pictures** (template): Scroll down and fall through your pictures: cloud gathers, each turns sharp, and you fly through it into the next.
+- **Live portfolio page** (template): A whole portfolio website you fall through: your name, your projects over the moving pictures, a page for each and an index. Press Export website.

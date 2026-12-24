@@ -1,7 +1,7 @@
 **Added** is the version a node first appeared in; **Updated** is the newest version that changed the node itself (changes that swept many nodes at once are not counted).
 
 <details>
-<summary>Input (15)</summary>
+<summary>Input (16)</summary>
 
 | Node | What it does | Added | Updated |
 | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | [Camera In](https://github.com/GustafMos/rsmps/wiki/Camera-In) | Live picture from a webcam, the camera of this phone or tablet, or another capture device (not the 3D camera;… | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) | [0.90.0-beta.51](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.51) |
 | [Crowd Cameras](https://github.com/GustafMos/rsmps/wiki/Crowd-Cameras) | Shows a big QR code for the audience, then puts the phones you let in on screen: one, a grid, or switching by… | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) |
 | [Media In](https://github.com/GustafMos/rsmps/wiki/Media-In) | Images and videos to process. Add many files: the graph runs once per file when exporting a batch. | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.90.0-beta.56](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.56) |
+| [Media Switcher](https://github.com/GustafMos/rsmps/wiki/Media-Switcher) | Shows one picture out of many, chosen by a number. | next beta | next beta |
 | [Phone Link](https://github.com/GustafMos/rsmps/wiki/Phone-Link) | Links your phone to this computer with one QR code and brings in what the phone sees (Image) and how you move… | [0.66.0](https://github.com/GustafMos/rsmps/releases/tag/v0.66.0) | [0.74.5](https://github.com/GustafMos/rsmps/releases/tag/v0.74.5) |
 | [Screen Capture](https://github.com/GustafMos/rsmps/wiki/Screen-Capture) | Brings a live picture of your screen, an app window or a browser tab into your project, for… | [0.74.1](https://github.com/GustafMos/rsmps/releases/tag/v0.74.1) | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) |
 | [Screen Touch](https://github.com/GustafMos/rsmps/wiki/Screen-Touch) | Tells you where fingers touch the screens of a Screen Wall, so a picture can follow a finger or react to a… | [0.90.0-beta.40](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.40) | [0.90.0-beta.46](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.46) |
@@ -34,7 +35,7 @@
 </details>
 
 <details>
-<summary>Generate (76)</summary>
+<summary>Generate (78)</summary>
 
 | Node | What it does | Added | Updated |
 | --- | --- | --- | --- |
@@ -56,6 +57,7 @@
 | [Cells](https://github.com/GustafMos/rsmps/wiki/Cells) | A grid of blocks where a few are lit and the rest are dark, re-rolled every few frames. It picks random… | [0.90.0-beta.20](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.20) | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) |
 | [Climbing Plant](https://github.com/GustafMos/rsmps/wiki/Climbing-Plant) | Grows ivy over a 3D model. It shows on an example block until you wire your own in. | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) |
 | [Cloth](https://github.com/GustafMos/rsmps/wiki/Cloth) | Drops a square sheet of cloth that falls and drapes over things: a tablecloth, a sheet over a ghost, a… | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) |
+| [Cloud Tunnel](https://github.com/GustafMos/rsmps/wiki/Cloud-Tunnel) | Draws a sky of cloud you fall through, with smoke in front of your picture. | next beta | next beta |
 | [Coating](https://github.com/GustafMos/rsmps/wiki/Coating) | Covers the top of a 3D model with a thick soft layer that has a wavy edge and drips, like icing on a donut or… | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) |
 | [Color](https://github.com/GustafMos/rsmps/wiki/Color) | Holds one color. Use it as a color setting, or as a flat picture the size of the frame. | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.80.0-beta.3](https://github.com/GustafMos/rsmps/releases/tag/v0.80.0-beta.3) |
 | [Decal](https://github.com/GustafMos/rsmps/wiki/Decal) | Puts a picture onto the surface of a 3D model: one sticker where you choose, or many small picture cards… | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) |
@@ -72,6 +74,7 @@
 | [Hypercube](https://github.com/GustafMos/rsmps/wiki/Hypercube) | A cube of 3, 4, 5 or 6 dimensions (cube, tesseract, penteract, hexeract) as a glowing wireframe, turning in… | [0.26.0](https://github.com/GustafMos/rsmps/releases/tag/v0.26.0) | [0.90.0-beta.51](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.51) |
 | [Image to 3D](https://github.com/GustafMos/rsmps/wiki/Image-to-3D) | Turns a picture into a solid object: the picture is its front (and back) face, transparent pixels are holes… | [0.6.0](https://github.com/GustafMos/rsmps/releases/tag/v0.6.0) | [0.90.0-beta.50](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.50) |
 | [Image to Splats](https://github.com/GustafMos/rsmps/wiki/Image-to-Splats) | Turns a picture (and its depth) into a 3D object made of soft splats, so a camera can move around it. It… | [0.6.0](https://github.com/GustafMos/rsmps/releases/tag/v0.6.0) | [0.90.0-beta.39](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.39) |
+| [Inflated Text](https://github.com/GustafMos/rsmps/wiki/Inflated-Text) | Blows words up into shiny chrome balloons. The colours you see are reflections: up to eight pictures hang… | next beta | next beta |
 | [Jelly 3D](https://github.com/GustafMos/rsmps/wiki/Jelly-3D) | Turns a 3D Model into jelly: it drops, squashes, wobbles and settles. Glass stays glass and metal stays metal. | [0.90.0-beta.46](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.46) | [0.90.0-beta.46](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.46) |
 | [Letter Colors](https://github.com/GustafMos/rsmps/wiki/Letter-Colors) | Gives each letter, word or line of a Text its own color. It does nothing alone: it hands a Letter effects… | [0.80.0-beta.1](https://github.com/GustafMos/rsmps/releases/tag/v0.80.0-beta.1) | [0.80.0-beta.1](https://github.com/GustafMos/rsmps/releases/tag/v0.80.0-beta.1) |
 | [Letter Offset](https://github.com/GustafMos/rsmps/wiki/Letter-Offset) | Moves, turns or resizes every letter of a Text separately. It does nothing alone: it hands a Letter effects… | [0.80.0-beta.1](https://github.com/GustafMos/rsmps/releases/tag/v0.80.0-beta.1) | [0.80.0-beta.1](https://github.com/GustafMos/rsmps/releases/tag/v0.80.0-beta.1) |
@@ -152,7 +155,7 @@
 </details>
 
 <details>
-<summary>Filter (38)</summary>
+<summary>Filter (41)</summary>
 
 | Node | What it does | Added | Updated |
 | --- | --- | --- | --- |
@@ -163,6 +166,7 @@
 | [Compression Artifacts](https://github.com/GustafMos/rsmps/wiki/Compression-Artifacts) | Heavy JPEG-style damage: visible 8x8 blocks, ringing around edges and smeared color. | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) |
 | [Datamosh](https://github.com/GustafMos/rsmps/wiki/Datamosh) | Datamosh over a chosen span: the look of a video that lost its key frames. | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) |
 | [Defocus](https://github.com/GustafMos/rsmps/wiki/Defocus) | Out-of-focus blur with a real camera look: the blur is a disc or polygon (bokeh), bright lights bloom into… | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) |
+| [Depth Flight](https://github.com/GustafMos/rsmps/wiki/Depth-Flight) | Turns a picture into a relief you fall through, from cloud to sharp picture to smoke. | next beta | next beta |
 | [Depth Scan](https://github.com/GustafMos/rsmps/wiki/Depth-Scan) | Scanner effects that move through the depth of a picture: a sheet of light sweeping from near to far, flowing… | [0.22.0](https://github.com/GustafMos/rsmps/releases/tag/v0.22.0) | [0.90.0-beta.29](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.29) |
 | [Despeckle](https://github.com/GustafMos/rsmps/wiki/Despeckle) | Removes isolated dust and specks from a cleaned drawing while leaving connected line art alone. A mark is a… | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) |
 | [Digital Glitch](https://github.com/GustafMos/rsmps/wiki/Digital-Glitch) | Looks like a broken video stream: blocks jump, slices tear, colors split and the picture freezes, in bursts… | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) |
@@ -177,12 +181,14 @@
 | [Halation](https://github.com/GustafMos/rsmps/wiki/Halation) | The red-orange glow film makes around bright lights: light that passes through the film, bounces off its back… | [0.10.0](https://github.com/GustafMos/rsmps/releases/tag/v0.10.0) | [0.10.0](https://github.com/GustafMos/rsmps/releases/tag/v0.10.0) |
 | [Interlace](https://github.com/GustafMos/rsmps/wiki/Interlace) | Gives moving things the comb-like tearing of old interlaced TV video. | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) |
 | [Lens Distortion](https://github.com/GustafMos/rsmps/wiki/Lens-Distortion) | Bends the picture like a lens does (barrel, fisheye or pincushion), or removes that bend from footage so… | [0.9.0](https://github.com/GustafMos/rsmps/releases/tag/v0.9.0) | [0.90.0-beta.20](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.20) |
+| [Light Shafts](https://github.com/GustafMos/rsmps/wiki/Light-Shafts) | Adds shafts of light from a chosen point across the picture. | next beta | next beta |
 | [Line Art](https://github.com/GustafMos/rsmps/wiki/Line-Art) | Turns a cleaned drawing into crisp, solid line art. | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) | [0.7.1](https://github.com/GustafMos/rsmps/releases/tag/v0.7.1) |
 | [Line Displacement](https://github.com/GustafMos/rsmps/wiki/Line-Displacement) | Redraws the picture as a stack of lines, each pushed sideways off its straight path by the brightness (or an… | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) |
 | [Liquid Warp](https://github.com/GustafMos/rsmps/wiki/Liquid-Warp) | Melts the picture into flowing swirls: from a gentle underwater wobble to marbled paper and oil on water. The… | [0.16.0](https://github.com/GustafMos/rsmps/releases/tag/v0.16.0) | [0.16.0](https://github.com/GustafMos/rsmps/releases/tag/v0.16.0) |
 | [Morph / Transition](https://github.com/GustafMos/rsmps/wiki/Morph-Transition) | Fades or morphs from picture A to picture B. Move Progress to change how far it has gone. | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) | [0.74.3](https://github.com/GustafMos/rsmps/releases/tag/v0.74.3) |
 | [Morph / Transition (timed)](https://github.com/GustafMos/rsmps/wiki/Morph-Transition-timed) | Morph / Transition that times itself over the project loop: A, then the change from A to B, then B. Tick… | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) |
 | [Normal Map](https://github.com/GustafMos/rsmps/wiki/Normal-Map) | Turns a picture, its silhouette or a height picture into a normal map (the blue-purple picture that tells a… | [0.7.0](https://github.com/GustafMos/rsmps/releases/tag/v0.7.0) | [0.90.0-beta.19](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.19) |
+| [Particle Reveal](https://github.com/GustafMos/rsmps/wiki/Particle-Reveal) | Makes a picture gather out of drifting particles or soft cloud, and come apart again. | next beta | next beta |
 | [Pixel Reveal](https://github.com/GustafMos/rsmps/wiki/Pixel-Reveal) | Makes a picture appear (or vanish) as a staircase of blocks, half-dissolved into checker dither and dots.… | [0.70.0](https://github.com/GustafMos/rsmps/releases/tag/v0.70.0) | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) |
 | [Pixel Sort](https://github.com/GustafMos/rsmps/wiki/Pixel-Sort) | The glitch classic: runs ("spans") of pixels are sorted along the row, column or any angle into smooth… | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) |
 | [RGB Delay](https://github.com/GustafMos/rsmps/wiki/RGB-Delay) | Splits the color channels in time and space: red from a moment earlier, blue from a moment later, each… | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) |
@@ -669,10 +675,12 @@
 </details>
 
 <details>
-<summary>Web (1)</summary>
+<summary>Web (3)</summary>
 
 | Node | What it does | Added | Updated |
 | --- | --- | --- | --- |
-| [Page](https://github.com/GustafMos/rsmps/wiki/Page) | Builds a web page out of your pictures and words. The viewer shows it as you edit. | [0.90.0-beta.46](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.46) | [0.90.0-beta.46](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.46) |
+| [Page](https://github.com/GustafMos/rsmps/wiki/Page) | Builds a web page out of your pictures and words. The viewer shows it as you edit. | [0.90.0-beta.46](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.46) | next beta |
+| [Page Input](https://github.com/GustafMos/rsmps/wiki/Page-Input) | Turns the scroll and pointer of a web page into numbers you can wire into anything. | next beta | next beta |
+| [Pointer Trail](https://github.com/GustafMos/rsmps/wiki/Pointer-Trail) | Draws where the pointer has been as a push map for smoke and particles. | next beta | next beta |
 
 </details>

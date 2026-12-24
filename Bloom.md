@@ -5,7 +5,7 @@ Makes bright areas glow by blurring them and adding the light back on top.
 | Family | Filter |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
 | Last updated | [0.90.0-beta.16](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.16) (2026-12-14) |
-| Used in | 8 built-in templates and presets |
+| Used in | 11 built-in templates and presets |
 
 ## Known limitations
 
@@ -58,6 +58,6 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 
 These templates use it. Open one and press play.
 
+- **Chrome letters** (template): A word in liquid chrome balloons that sway and mirror colour panels, with a soft glow and film grain. Type your word and wire your own pictures into Reflections.
 - **Logo fall with Infinite Zoom** (template): A letter that keeps falling into its own hole. Type another letter, or put a logo with a hole in it in place of the text.
 - **Feedback tunnel** (template): A spinning star fed back into itself: a color-shifting tunnel with a glow.
-- **Kaleidoscope** (template): Six-fold mirror of a slowly turning color field. Loops exactly.

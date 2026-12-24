@@ -5,7 +5,7 @@ Use a mask as the image transparency: white keeps the image, black makes it see-
 | Family | Composite |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
 | Last updated | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
-| Used in | No built-in template yet |
+| Used in | 1 built-in template or preset |
 
 ## Known limitations
 
@@ -41,3 +41,9 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 - [Alpha to Mask](https://github.com/GustafMos/rsmps/wiki/Alpha-to-Mask)
 - [Cutout](https://github.com/GustafMos/rsmps/wiki/Cutout)
 - [Image to Mask](https://github.com/GustafMos/rsmps/wiki/Image-to-Mask)
+
+## See it working
+
+These templates use it. Open one and press play.
+
+- **Picture from cloud** (template): A colorful orb gathers out of soft cloud over a dark sky, rests, and drifts apart again. Put your picture in its place.

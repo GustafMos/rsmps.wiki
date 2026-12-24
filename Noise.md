@@ -5,7 +5,7 @@ Fractal noise texture. Animates and loops seamlessly over the project duration.
 | Family | Generate |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
 | Last updated | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
-| Used in | 11 built-in templates and presets |
+| Used in | 12 built-in templates and presets |
 
 ## Known limitations
 

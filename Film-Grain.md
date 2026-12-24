@@ -5,7 +5,7 @@ Adds film grain. The grain changes every frame but repeats exactly at the end of
 | Family | Stylize |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
 | Last updated | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) (2026-12-22) |
-| Used in | 5 built-in templates and presets |
+| Used in | 8 built-in templates and presets |
 
 ## Known limitations
 
@@ -59,6 +59,6 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 
 These templates use it. Open one and press play.
 
+- **Chrome letters** (template): A word in liquid chrome balloons that sway and mirror colour panels, with a soft glow and film grain. Type your word and wire your own pictures into Reflections.
 - **VHS look** (template): A test card through tape wobble, color bleed, scanlines and grain. Put your clip in front of the analog node to use it.
 - **Poster in layers** (template): A sunset poster in one layer stack: sky gradient, sun shape, drawn hills and birds, a title and grain on top. Open layers on Poster to hide, move or swap them.
-- **Neon color cycle** (template): Your clip repainted in flowing neon bands of green, pink, violet and orange, with a soft glow and grain. Change Colors on the Color Cycle node.
