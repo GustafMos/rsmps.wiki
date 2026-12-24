@@ -5,7 +5,7 @@ Sets the black point, white point and midtones, and limits the output range.
 | Family | Color |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
 | Last updated | [0.90.0-beta.28](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.28) (2026-12-15) |
-| Used in | 3 built-in templates and presets |
+| Used in | 4 built-in templates and presets |
 
 ## Known limitations
 
@@ -58,5 +58,6 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 
 These templates use it. Open one and press play.
 
+- **Broken Broadcast** (template): A head in side light and drifting smoke, seen as a failing video signal: streaks, leaking blue light and torn lines. Loops exactly. Swap the made head for your own portrait.
 - **Glow Blobs** (template): Your clip melted into soft bright cyan shapes on near-black, with a strong blue glow, fine scan lines and a thin frame. Change Blob size to taste.
 - **Teal and orange grade** (template): The classic split-tone look on a colorful test field. Move the same nodes in front of your clip.

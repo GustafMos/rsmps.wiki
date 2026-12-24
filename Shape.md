@@ -5,7 +5,7 @@ A flat shape: rectangle, circle, polygon, star, line or ring.
 | Family | Generate |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
 | Last updated | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) (2026-12-05) |
-| Used in | 10 built-in templates and presets |
+| Used in | 11 built-in templates and presets |
 
 ## Known limitations
 

@@ -5,7 +5,7 @@ Layer many images on top of each other. The top row of the list is drawn on top,
 | Family | Composite |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
 | Last updated | [0.90.0-beta.52](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.52) (2026-12-22) |
-| Used in | 7 built-in templates and presets |
+| Used in | 8 built-in templates and presets |
 
 ## Known limitations
 
@@ -47,4 +47,4 @@ These templates use it. Open one and press play.
 
 - **Touch the wall** (template): Touch any phone, tablet or monitor of a Screen Wall and a ring follows your finger across all the screens. Scan the code on each screen, then touch one.
 - **Projector Camera: map a box** (template): Light a real box from its 3D model. Select the Projector Camera, tap 6 corners in Pick, switch to Aim and drag each cross onto the real corner.
-- **Things floating in water** (template): A box of water with a cube that floats and a ball that sinks. Press play. Select the cube or the ball and open Put in liquid to change what it does.
+- **Broken Broadcast** (template): A head in side light and drifting smoke, seen as a failing video signal: streaks, leaking blue light and torn lines. Loops exactly. Swap the made head for your own portrait.

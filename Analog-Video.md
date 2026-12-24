@@ -4,7 +4,7 @@ Degrades the picture the way an analogue video signal would, before it reaches t
 | --- | --- |
 | Family | Stylize |
 | Added in | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) (2026-11-16) |
-| Last updated | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) (2026-11-16) |
+| Last updated | next beta |
 | Used in | 4 built-in templates and presets |
 
 ## Known limitations
@@ -103,6 +103,7 @@ Degrades the picture the way an analogue video signal would, before it reaches t
 - [Dust & Scratches](https://github.com/GustafMos/rsmps/wiki/Dust-and-Scratches)
 - [Chroma Smear](https://github.com/GustafMos/rsmps/wiki/Chroma-Smear)
 - [Film Gauge](https://github.com/GustafMos/rsmps/wiki/Film-Gauge)
+- [Carrier Loss](https://github.com/GustafMos/rsmps/wiki/Carrier-Loss)
 
 ## See it working
 

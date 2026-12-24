@@ -4,7 +4,7 @@ Makes the colour errors of a PAL analog TV: hues shift and every other line flip
 | --- | --- |
 | Family | Stylize |
 | Added in | [0.90.0-beta.41](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.41) (2026-12-21) |
-| Last updated | [0.90.0-beta.41](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.41) (2026-12-21) |
+| Last updated | next beta |
 | Used in | 1 built-in template or preset |
 
 ## Known limitations
@@ -59,6 +59,7 @@ Runs the picture through a PAL analog video decoder: the colour phase drifts and
 - [Analog Video](https://github.com/GustafMos/rsmps/wiki/Analog-Video)
 - [Chroma Smear](https://github.com/GustafMos/rsmps/wiki/Chroma-Smear)
 - [CRT Display](https://github.com/GustafMos/rsmps/wiki/CRT-Display)
+- [Carrier Loss](https://github.com/GustafMos/rsmps/wiki/Carrier-Loss)
 
 ## See it working
 

@@ -4,7 +4,7 @@ Copies the picture through a worn tape, compressed video or photocopier again an
 | --- | --- |
 | Family | Filter |
 | Added in | [0.90.0-beta.1](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.1) (2026-12-10) |
-| Last updated | [0.90.0-beta.1](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.1) (2026-12-10) |
+| Last updated | next beta |
 | Used in | 1 built-in template or preset |
 
 ## Known limitations
@@ -57,6 +57,7 @@ Copies the picture through a worn medium again and again (a tape, a compressed v
 - [Compression Artifacts](https://github.com/GustafMos/rsmps/wiki/Compression-Artifacts)
 - [Analog Video](https://github.com/GustafMos/rsmps/wiki/Analog-Video)
 - [Chroma Smear](https://github.com/GustafMos/rsmps/wiki/Chroma-Smear)
+- [Carrier Loss](https://github.com/GustafMos/rsmps/wiki/Carrier-Loss)
 
 ## See it working
 

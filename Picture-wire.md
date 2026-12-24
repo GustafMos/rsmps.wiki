@@ -10,7 +10,7 @@ Most nodes in RSMPS pass pictures along. A mask also fits where a picture is wan
 
 A wire joins an output to an input of the same type. Sockets are colored by type, and the app refuses a wire that does not fit.
 
-## Nodes that make picture (353)
+## Nodes that make picture (354)
 
 - [MIDI to Points](https://github.com/GustafMos/rsmps/wiki/MIDI-to-Points)
 - [Oscilloscope](https://github.com/GustafMos/rsmps/wiki/Oscilloscope)
@@ -74,6 +74,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Analog Video](https://github.com/GustafMos/rsmps/wiki/Analog-Video)
 - [Bloom](https://github.com/GustafMos/rsmps/wiki/Bloom)
 - [Blur](https://github.com/GustafMos/rsmps/wiki/Blur)
+- [Carrier Loss](https://github.com/GustafMos/rsmps/wiki/Carrier-Loss)
 - [Compression Artifacts](https://github.com/GustafMos/rsmps/wiki/Compression-Artifacts)
 - [Codec Datamosh](https://github.com/GustafMos/rsmps/wiki/Codec-Datamosh)
 - [Datamosh](https://github.com/GustafMos/rsmps/wiki/Datamosh)
@@ -366,7 +367,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Transform](https://github.com/GustafMos/rsmps/wiki/Transform)
 - [Pointer Trail](https://github.com/GustafMos/rsmps/wiki/Pointer-Trail)
 
-## Nodes that take picture (309)
+## Nodes that take picture (310)
 
 - [Oscilloscope](https://github.com/GustafMos/rsmps/wiki/Oscilloscope)
 - [Outlines to Audio](https://github.com/GustafMos/rsmps/wiki/Outlines-to-Audio)
@@ -432,6 +433,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Analog Video](https://github.com/GustafMos/rsmps/wiki/Analog-Video)
 - [Bloom](https://github.com/GustafMos/rsmps/wiki/Bloom)
 - [Blur](https://github.com/GustafMos/rsmps/wiki/Blur)
+- [Carrier Loss](https://github.com/GustafMos/rsmps/wiki/Carrier-Loss)
 - [Compression Artifacts](https://github.com/GustafMos/rsmps/wiki/Compression-Artifacts)
 - [Codec Datamosh](https://github.com/GustafMos/rsmps/wiki/Codec-Datamosh)
 - [Datamosh](https://github.com/GustafMos/rsmps/wiki/Datamosh)
