@@ -40,6 +40,7 @@ A picture as a relief of its depth map that you fall through: soft cloud gathers
 - **Formed at** _(advanced)_: Starts at 0.08. Goes from -0.2 to 0.3.
 - **Sharp at** _(advanced)_: Starts at 0.27. Goes from 0.1 to 0.45.
 - **Leaves at** _(advanced)_: Starts at 0.77. Goes from 0.55 to 0.8.
+- **Gathered** _(advanced)_: Below 1 the shape has not fully formed yet. Ramp it up to make the first picture gather out of particles. Starts at 1. Goes from 0 to 1.
 - **Second comes** _(advanced)_: Choices: With Progress (Melts in just after the sharp moment); By Second mix (Melts in as far as Second mix says, for example after a long rest). Starts as With Progress.
 - **Second mix** _(advanced)_: How much of the second picture has melted in. Starts at 0. Goes from 0 to 1.
 - **Tall screen focus** _(advanced)_: On a tall screen: which column of a wide picture stays in view. Starts at 0.5. Goes from 0 to 1.
@@ -52,6 +53,7 @@ A picture as a relief of its depth map that you fall through: soft cloud gathers
 - [Second picture](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video).
 - [Second depth](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video).
 - [Push map](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video).
+- [Behind](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video).
 
 ## Wires out
 

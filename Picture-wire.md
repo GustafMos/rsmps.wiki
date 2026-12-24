@@ -10,7 +10,7 @@ Most nodes in RSMPS pass pictures along. A mask also fits where a picture is wan
 
 A wire joins an output to an input of the same type. Sockets are colored by type, and the app refuses a wire that does not fit.
 
-## Nodes that make picture (347)
+## Nodes that make picture (353)
 
 - [MIDI to Points](https://github.com/GustafMos/rsmps/wiki/MIDI-to-Points)
 - [Oscilloscope](https://github.com/GustafMos/rsmps/wiki/Oscilloscope)
@@ -130,11 +130,15 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Cloth](https://github.com/GustafMos/rsmps/wiki/Cloth)
 - [Cloud Tunnel](https://github.com/GustafMos/rsmps/wiki/Cloud-Tunnel)
 - [Coating](https://github.com/GustafMos/rsmps/wiki/Coating)
+- [Disc Gallery](https://github.com/GustafMos/rsmps/wiki/Disc-Gallery)
 - [Draw](https://github.com/GustafMos/rsmps/wiki/Draw)
 - [Drip Trail](https://github.com/GustafMos/rsmps/wiki/Drip-Trail)
+- [Endless Road](https://github.com/GustafMos/rsmps/wiki/Endless-Road)
 - [Flag](https://github.com/GustafMos/rsmps/wiki/Flag)
+- [Flower Net](https://github.com/GustafMos/rsmps/wiki/Flower-Net)
 - [Footprints](https://github.com/GustafMos/rsmps/wiki/Footprints)
 - [Fractal](https://github.com/GustafMos/rsmps/wiki/Fractal)
+- [Free Fall](https://github.com/GustafMos/rsmps/wiki/Free-Fall)
 - [Gradient](https://github.com/GustafMos/rsmps/wiki/Gradient)
 - [Hypercube](https://github.com/GustafMos/rsmps/wiki/Hypercube)
 - [Image to 3D](https://github.com/GustafMos/rsmps/wiki/Image-to-3D)
@@ -151,6 +155,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Physics](https://github.com/GustafMos/rsmps/wiki/Physics)
 - [Pickups](https://github.com/GustafMos/rsmps/wiki/Pickups)
 - [Decal](https://github.com/GustafMos/rsmps/wiki/Decal)
+- [Pop-up Book](https://github.com/GustafMos/rsmps/wiki/Pop-up-Book)
 - [Projector Camera](https://github.com/GustafMos/rsmps/wiki/Projector-Camera)
 - [Race Track](https://github.com/GustafMos/rsmps/wiki/Race-Track)
 - [Ragdoll](https://github.com/GustafMos/rsmps/wiki/Ragdoll)
@@ -173,6 +178,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Texture Wave](https://github.com/GustafMos/rsmps/wiki/Texture-Wave)
 - [Texture Weave](https://github.com/GustafMos/rsmps/wiki/Texture-Weave)
 - [Draw Track](https://github.com/GustafMos/rsmps/wiki/Draw-Track)
+- [TV Wall](https://github.com/GustafMos/rsmps/wiki/TV-Wall)
 - [Voronoi](https://github.com/GustafMos/rsmps/wiki/Voronoi)
 - [Wear Mask](https://github.com/GustafMos/rsmps/wiki/Wear-Mask)
 - [Camera In](https://github.com/GustafMos/rsmps/wiki/Camera-In)
@@ -360,7 +366,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Transform](https://github.com/GustafMos/rsmps/wiki/Transform)
 - [Pointer Trail](https://github.com/GustafMos/rsmps/wiki/Pointer-Trail)
 
-## Nodes that take picture (307)
+## Nodes that take picture (309)
 
 - [Oscilloscope](https://github.com/GustafMos/rsmps/wiki/Oscilloscope)
 - [Outlines to Audio](https://github.com/GustafMos/rsmps/wiki/Outlines-to-Audio)
@@ -478,11 +484,13 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Inflated Text](https://github.com/GustafMos/rsmps/wiki/Inflated-Text)
 - [Cloth](https://github.com/GustafMos/rsmps/wiki/Cloth)
 - [Cloud Tunnel](https://github.com/GustafMos/rsmps/wiki/Cloud-Tunnel)
+- [Disc Gallery](https://github.com/GustafMos/rsmps/wiki/Disc-Gallery)
 - [Draw](https://github.com/GustafMos/rsmps/wiki/Draw)
 - [Drip Trail](https://github.com/GustafMos/rsmps/wiki/Drip-Trail)
 - [Flag](https://github.com/GustafMos/rsmps/wiki/Flag)
 - [Footprints](https://github.com/GustafMos/rsmps/wiki/Footprints)
 - [Fractal](https://github.com/GustafMos/rsmps/wiki/Fractal)
+- [Free Fall](https://github.com/GustafMos/rsmps/wiki/Free-Fall)
 - [Gradient](https://github.com/GustafMos/rsmps/wiki/Gradient)
 - [Hypercube](https://github.com/GustafMos/rsmps/wiki/Hypercube)
 - [Image to 3D](https://github.com/GustafMos/rsmps/wiki/Image-to-3D)
