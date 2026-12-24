@@ -105,7 +105,7 @@
 | [Subdivision](https://github.com/GustafMos/rsmps/wiki/Subdivision) | Rounds off a 3D Model like a subdivision modifier: every face is split and the surface settles into a smooth… | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.90.0-beta.52](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.52) |
 | [Subtitles](https://github.com/GustafMos/rsmps/wiki/Subtitles) | Turns an .srt / .vtt file (or lines you type) into a styled caption overlay on a transparent image:… | [0.6.0](https://github.com/GustafMos/rsmps/releases/tag/v0.6.0) | [0.90.0-beta.27](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.27) |
 | [Test Pattern](https://github.com/GustafMos/rsmps/wiki/Test-Pattern) | Makes a chart for setting up a projector or a screen. The Alignment Grid shows whether the picture is… | [0.90.0-beta.30](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.30) | [0.90.0-beta.46](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.46) |
-| [Text](https://github.com/GustafMos/rsmps/wiki/Text) | Draws text on a transparent image, with optional outline. Needs the app to rasterize fonts (empty in headless… | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.80.0-beta.1](https://github.com/GustafMos/rsmps/releases/tag/v0.80.0-beta.1) |
+| [Text](https://github.com/GustafMos/rsmps/wiki/Text) | Draws text on a transparent image, with optional outline. Needs the app to rasterize fonts (empty in headless… | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | next beta |
 | [Texture Noise](https://github.com/GustafMos/rsmps/wiki/Texture-Noise) | A noise picture that repeats without a seam: soft, ridged, billow, cells, cracks or grain. For rust, leather,… | [0.90.0-beta.53](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.53) | [0.90.0-beta.53](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.53) |
 | [Texture Scratches](https://github.com/GustafMos/rsmps/wiki/Texture-Scratches) | Seamless scratches, white on black, for wear. | [0.90.0-beta.53](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.53) | [0.90.0-beta.53](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.53) |
 | [Texture Tiles](https://github.com/GustafMos/rsmps/wiki/Texture-Tiles) | Seamless tiles. Image is their height (tiles high, gaps low), Tiles is white on the tiles, Random is one grey… | [0.90.0-beta.53](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.53) | [0.90.0-beta.53](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.53) |
@@ -155,7 +155,7 @@
 </details>
 
 <details>
-<summary>Filter (41)</summary>
+<summary>Filter (42)</summary>
 
 | Node | What it does | Added | Updated |
 | --- | --- | --- | --- |
@@ -198,6 +198,7 @@
 | [Star Glow](https://github.com/GustafMos/rsmps/wiki/Star-Glow) | Star-shaped rays of light from the brightest points, like a star filter on a lens: sparkles on water, lamps,… | [0.9.0](https://github.com/GustafMos/rsmps/releases/tag/v0.9.0) | [0.9.0](https://github.com/GustafMos/rsmps/releases/tag/v0.9.0) |
 | [Style Melt](https://github.com/GustafMos/rsmps/wiki/Style-Melt) | A transition where picture A is repainted in the texture and colours of picture B, melts into its shapes and… | [0.17.0](https://github.com/GustafMos/rsmps/releases/tag/v0.17.0) | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) |
 | [Turbulent Displace](https://github.com/GustafMos/rsmps/wiki/Turbulent-Displace) | Warps the image with a flowing noise field: heat haze, water ripple, wobbly hand-drawn edges. Loops… | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) |
+| [Turning Discs](https://github.com/GustafMos/rsmps/wiki/Turning-Discs) | Turns one picture into a cloud of discs and back into another picture. | next beta | next beta |
 | [Wave Lines](https://github.com/GustafMos/rsmps/wiki/Wave-Lines) | Redraws the picture as wavy lines whose ripples speed up and grow where the picture is bright. | [0.90.0-beta.1](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.1) | [0.90.0-beta.46](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.46) |
 | [Wave Warp](https://github.com/GustafMos/rsmps/wiki/Wave-Warp) | Bends the picture with sine waves (rows slide sideways, columns slide up and down), a flowing noise warp and… | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) |
 

@@ -10,7 +10,7 @@ Most nodes in RSMPS pass pictures along. A mask also fits where a picture is wan
 
 A wire joins an output to an input of the same type. Sockets are colored by type, and the app refuses a wire that does not fit.
 
-## Nodes that make picture (344)
+## Nodes that make picture (345)
 
 - [MIDI to Points](https://github.com/GustafMos/rsmps/wiki/MIDI-to-Points)
 - [Oscilloscope](https://github.com/GustafMos/rsmps/wiki/Oscilloscope)
@@ -112,6 +112,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [AI Style Transfer](https://github.com/GustafMos/rsmps/wiki/AI-Style-Transfer)
 - [Morph / Transition (timed)](https://github.com/GustafMos/rsmps/wiki/Morph-Transition-timed)
 - [Morph / Transition](https://github.com/GustafMos/rsmps/wiki/Morph-Transition)
+- [Turning Discs](https://github.com/GustafMos/rsmps/wiki/Turning-Discs)
 - [Smart Upscale](https://github.com/GustafMos/rsmps/wiki/Smart-Upscale)
 - [Wave Lines](https://github.com/GustafMos/rsmps/wiki/Wave-Lines)
 - [Wave Warp](https://github.com/GustafMos/rsmps/wiki/Wave-Warp)
@@ -357,7 +358,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Transform](https://github.com/GustafMos/rsmps/wiki/Transform)
 - [Pointer Trail](https://github.com/GustafMos/rsmps/wiki/Pointer-Trail)
 
-## Nodes that take picture (306)
+## Nodes that take picture (307)
 
 - [Oscilloscope](https://github.com/GustafMos/rsmps/wiki/Oscilloscope)
 - [Outlines to Audio](https://github.com/GustafMos/rsmps/wiki/Outlines-to-Audio)
@@ -461,6 +462,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [AI Style Transfer](https://github.com/GustafMos/rsmps/wiki/AI-Style-Transfer)
 - [Morph / Transition (timed)](https://github.com/GustafMos/rsmps/wiki/Morph-Transition-timed)
 - [Morph / Transition](https://github.com/GustafMos/rsmps/wiki/Morph-Transition)
+- [Turning Discs](https://github.com/GustafMos/rsmps/wiki/Turning-Discs)
 - [Smart Upscale](https://github.com/GustafMos/rsmps/wiki/Smart-Upscale)
 - [Wave Lines](https://github.com/GustafMos/rsmps/wiki/Wave-Lines)
 - [Wave Warp](https://github.com/GustafMos/rsmps/wiki/Wave-Warp)

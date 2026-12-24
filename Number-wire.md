@@ -70,8 +70,9 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Region Info](https://github.com/GustafMos/rsmps/wiki/Region-Info)
 - [Page Input](https://github.com/GustafMos/rsmps/wiki/Page-Input)
 
-## Nodes that take number (20)
+## Nodes that take number (21)
 
+- [Turning Discs](https://github.com/GustafMos/rsmps/wiki/Turning-Discs)
 - [Draw Arena](https://github.com/GustafMos/rsmps/wiki/Draw-Arena)
 - [Arena Walker](https://github.com/GustafMos/rsmps/wiki/Arena-Walker)
 - [Auto Attack](https://github.com/GustafMos/rsmps/wiki/Auto-Attack)
