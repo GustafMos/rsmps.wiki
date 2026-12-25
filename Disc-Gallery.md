@@ -46,6 +46,7 @@ Many pictures at once, as a river, a wall or a ring. Each one is a sharp picture
 - **Big first one** _(advanced)_: The first picture stands larger in the river and the ring. A switch, off to start with.
 - **Tile colour** _(advanced)_: Behind see-through pictures on the wall. A color, starting at #2b2723.
 - **Still counts** _(advanced)_: How many stills each picture has, in order, like 3 4 2. Text.
+- **Subjects** _(advanced)_: Where the subject is in each picture, then in each still, from the left and from the top: 0.53 0.27, 0.22 0.42, - (a dash = the middle). The tiles of the wall crop to it. Text.
 - **Wall plan** _(advanced)_: First line: columns rows. Then one line per picture: column row width height, from 0. Text.
 - **Tall wall plan** _(advanced)_: Text.
 
