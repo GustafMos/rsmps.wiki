@@ -35,7 +35,7 @@ A web page made from your project: a heading, text, your moving pictures and but
 - **Text size**: Starts at 1. Goes from 0.6 to 1.6.
 - **Words position**: On a phone the words are always at the bottom. Low left, small: a quiet caption low in the corner, with a large underlined Open button. Choices: Bottom left; Bottom right; Top left; Low left, small; Low centre, small; Front panel (A dark strip along the bottom with the title, its line and an Open button, like the front of an old set); No caption (No words under the picture: only the hint and the menu). Starts as Bottom left.
 - **Projects open**: Beside: a coloured panel slides in at the side (at the bottom on a phone) and the picture stays live next to it. On the picture: the words stand straight on the live picture. Disc menu: a big title and a list to choose from, like a film disc. Choices: Over the picture; Beside the picture; On the picture; Disc menu. Starts as Over the picture.
-- **Menu words** _(advanced)_: The words of the disc menu, with commas between: Play, Scenes, Credits, Next, Close, Back. Text.
+- **Menu words** _(advanced)_: The words of the disc menu, with commas between: Play, Scenes, Credits, Next, Close, Back. Two more name the arrows between scenes: Previous, Next. Text.
 - **Title fonts** _(advanced)_: A font for the big title of each project, in the order of the projects. Missing ones use the text font. Your own files: drop them on the node or choose them here.
 - **Menu layouts** _(advanced)_: A layout for each project’s disc menu, in order: list, stair, glow, pop, strip, studio. Empty = one look for all. Text.
 - **Screensaver word** _(advanced)_: After 20 seconds in a disc menu this word bounces about until the visitor does something. Empty = never. Text.
@@ -72,6 +72,7 @@ A web page made from your project: a heading, text, your moving pictures and but
 - **Panel look** _(advanced)_: Choices: Sheet with a bar; Soft fade (The words rise out of a soft fade and Close stands in the corner. A paragraph that starts with * stands between two lines). Starts as Sheet with a bar.
 - **Hint place** _(advanced)_: Choices: At the bottom; Top left. Starts as At the bottom.
 - **Next with titles** _(advanced)_: The panel ends with the titles of the project before and after. A switch, off to start with.
+- **Related projects** _(advanced)_: A project ends with up to four others that share its maker (in the line) or its jobs (in the first paragraph, separated by commas). A switch, off to start with.
 - **Caption shows** _(advanced)_: Choices: When sharp; Always; Nearest ahead (Names the largest clickable thing in the picture, and hides when there is none). Starts as When sharp.
 - **Caption motion** _(advanced)_: Choices: Letters gather; Letters slide up; Fade up. Starts as Letters gather.
 - **Caption place** _(advanced)_: Where the words stand on each picture. The emptiest corner is found when the website is exported. Choices: As set; Emptiest corner. Starts as As set.

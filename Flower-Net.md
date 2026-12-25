@@ -38,6 +38,8 @@ Your projects as glass buds tied by striped cords to what they share. The open o
 - **Words corner** _(advanced)_: Keeps the names out of the bottom left corner, where the words of a page sit: share of the width and height. Two numbers, starting at 0.26 and 0.24 of the picture size (0 to 1). Each goes from 0 to 0.6.
 - **Closed colour** _(advanced)_: The ground while nothing is open, like #ff5a4e. Text, starting as "#ff5a4e".
 - **Big name** _(advanced)_: Written large behind the buds while nothing is open, one word a line, up to three. Text.
+- **Hide big name** _(advanced)_: 1 takes the big name away. Wire Page Input Page over it. Starts at 0. Goes from -1000 to 1000.
+- **Subjects** _(advanced)_: Where the subject is in each picture, from the left and from the top: 0.53 0.27, 0.22 0.42, - (a dash = the middle). Every crop keeps it in view. Subject Points sets them by tapping. Text.
 - **Finger X** _(advanced)_: Where the mouse or finger is, -1 to 1. Page Input has it. Starts at 0. Goes from -1000 to 1000.
 - **Finger Y** _(advanced)_: Page Input has it. Starts at 0. Goes from -1000 to 1000.
 - **Pointing** _(advanced)_: 1 while a mouse is over the picture or a finger touches it. Starts at 0. Goes from -1000 to 1000.

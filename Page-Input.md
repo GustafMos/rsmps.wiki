@@ -32,7 +32,7 @@ What a visitor of your web page does, as numbers: how far they have scrolled, in
 - **Picture** _(advanced)_: By hand: which picture of the open project shows. Starts at 0. Goes from 0 to 1000, whole numbers only.
 - **Preview start** _(advanced)_: Starts at 0.1. Goes from 0 to 1000.
 - **Moves**: Choices: Fall (The live page drifts by itself and the visitor pushes it on); Step by step (The live page waits. One swipe, wheel notch, arrow key or button goes one section on); Drive (The live page goes forward by itself. Hold for gas, tap or wheel for a boost, drag sideways to steer. Wire Lane into the steering); Fall and steer (Up and down scrolls like a page, dragging sideways or Left and Right steers and stays. A tap only counts. Wire Lane, Taps and Tap X into Free Fall); Look round (The live page stays where it is: a drag or the wheel turns and raises the view, arrow keys pick things. Wire Look X and Look Y into the camera); Turn pages (The pages of a book: a finger takes a page along, the wheel holds it in the air, the sides and arrow keys turn one. Before the first section and after the last is the shut cover. Down and Watch are told: wire Brake, Watch and Watched project into Pop-up Book); Roam (A net of things, one open at a time: hover or tap opens, drag pans, turns or pulls, wheel and pinch zoom. Position is -1 while nothing is open. Wire into Flower Net). Starts as Fall.
-- **Show by itself**: Project numbers, like 2 0 5 (0 = the first): they open one after another until the first touch. Empty = none. Text.
+- **Show by itself**: Project numbers, like 2 0 5 (0 = the first): they open one after another until the first touch, and in the editor. Empty = none. Text.
 - **Show each for** _(advanced)_: Seconds each stays open. Starts at 2.9 seconds. Goes from 0.5 to 30.
 - **Auto fall**: On the live page: sections per second while nobody touches it. 0 = it waits. Starts at 0.1. Goes from 0 to 1.
 - **Feel**: How the live page answers the hand. Choices: Gentle (Short pushes; keys and taps glide to the next rest point); Momentum (Swipes, the wheel, keys and taps throw you on, two fingers pinch, and it coasts back to the creep). Starts as Gentle.
@@ -61,7 +61,7 @@ What a visitor of your web page does, as numbers: how far they have scrolled, in
 - **Drag per section** _(advanced)_: How far a finger drags for one section, in window heights (or widths, see Drag measured in). Starts at 0.28. Goes from 0.02 to 4.
 - **Drag measured in** _(advanced)_: Choices: Window height; Window width (Good for pictures that move sideways. A window wider than 1120 pixels counts as that wide). Starts as Window height.
 - **Drag direction** _(advanced)_: Choices: Both (Up and sideways both move the page); Up and down (Only up and down moves it); First stroke (The way a stroke starts is the way it counts). Starts as Both.
-- **Advanced outputs**: Shows Scroll speed, Pointer X, Pointer Y, Finger X, Finger Y, Pointer speed, Press, Rest time, Open, Open project, Picture number, Hover, Drag, Lane, Gas, Brake, Taps, Tap X, Tap Y, Tapped thing, Look X, Look Y, Pan X, Pan Y, Zoom, Grab, Pointing, Watch, Watched project and Menu view. A switch, off to start with.
+- **Advanced outputs**: Shows Scroll speed, Pointer X, Pointer Y, Finger X, Finger Y, Pointer speed, Press, Rest time, Open, Open project, Picture number, Hover, Drag, Lane, Gas, Brake, Taps, Tap X, Tap Y, Tapped thing, Look X, Look Y, Pan X, Pan Y, Zoom, Grab, Pointing, Watch, Watched project, Menu view, Page over it and Window height. A switch, off to start with.
 
 ## Wires in
 
@@ -102,6 +102,8 @@ Nothing goes in: this node makes its result by itself.
 - [Watch](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.
 - [Watched project](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.
 - [Menu view](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.
+- [Page over it](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.
+- [Window height](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.
 
 ## Connect next
 

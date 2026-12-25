@@ -41,7 +41,8 @@ A pile of old tube televisions in a dim shop, each playing its own pictures and 
 - **Tap X** _(advanced)_: Starts at 0. Goes from -1 to 1.
 - **Tap Y** _(advanced)_: Starts at 0. Goes from -1 to 1.
 - **Tap fixes roll** _(advanced)_: On a web page the first tap on a rolling set only steadies its picture. A switch, off to start with.
-- **Menu view** _(advanced)_: Wire Page Input Menu view: scenes and credits darken, one scene shows whole. Starts at 0. Goes from 0 to 4, whole numbers only.
+- **Menu view** _(advanced)_: Wire Page Input Menu view: scenes and credits darken, one scene shows clear. Starts at 0. Goes from 0 to 4, whole numbers only.
+- **Window height** _(advanced)_: Wire Page Input Window height: the case round an open set fits the words of the page. 0 = guessed. Starts at 0. At least 0.
 - **Shade per item** _(advanced)_: Text shade of each project: left bottom ends all none. Empty = Text shade for all. Text.
 - **Hover**: The project pointed at, 0 = the first, -1 = none. Wire Page Input Hover. Starts at -1. Goes from -1 to 1000, whole numbers only.
 - **Open**: 1 flies into one set until its picture fills the frame. Starts at 0. Goes from 0 to 1.
@@ -58,6 +59,7 @@ A pile of old tube televisions in a dim shop, each playing its own pictures and 
 - **Text shade** _(advanced)_: Darkens part of an open picture, under words laid over it. Choices: None; Left; Bottom; All over; Top and bottom. Starts as None.
 - **Switch off** _(advanced)_: Folds the open picture to a line. Starts at 0. Goes from 0 to 1.
 - **Depth pictures** _(advanced)_: One per picture, white = near: the open picture sways in depth. Your own files: drop them on the node or choose them here.
+- **Subjects** _(advanced)_: Where the subject is in each picture, from the left and from the top: 0.53 0.27, 0.22 0.42, - (a dash = the middle). An open set crops to it. Subject Points sets them by tapping. Text.
 - **Framing** _(advanced)_: Width, height, middle height, sign height, sign width. Empty = fitted to the pile. Text.
 - **Tall framing** _(advanced)_: Text.
 - **Screen font** _(advanced)_: For letters and names (.woff2 or .ttf). Your own files: drop them on the node or choose them here.
