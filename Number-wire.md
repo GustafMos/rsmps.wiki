@@ -10,7 +10,7 @@ Wire a number into the small socket beside a setting to make that setting follow
 
 A wire joins an output to an input of the same type. Sockets are colored by type, and the app refuses a wire that does not fit.
 
-## Nodes that make number (57)
+## Nodes that make number (58)
 
 - [Envelope Follower](https://github.com/GustafMos/rsmps/wiki/Envelope-Follower)
 - [Beat Detector](https://github.com/GustafMos/rsmps/wiki/Beat-Detector)
@@ -69,6 +69,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Marker Camera](https://github.com/GustafMos/rsmps/wiki/Marker-Camera)
 - [Region Info](https://github.com/GustafMos/rsmps/wiki/Region-Info)
 - [Page Input](https://github.com/GustafMos/rsmps/wiki/Page-Input)
+- [Subject Points](https://github.com/GustafMos/rsmps/wiki/Subject-Points)
 
 ## Nodes that take number (21)
 

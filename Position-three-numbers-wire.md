@@ -8,10 +8,11 @@ Three numbers (x, y, z), such as a position or a direction in 3D.
 
 A wire joins an output to an input of the same type. Sockets are colored by type, and the app refuses a wire that does not fit.
 
-## Nodes that make position (three numbers) (17)
+## Nodes that make position (three numbers) (19)
 
 - [Follow Path](https://github.com/GustafMos/rsmps/wiki/Follow-Path)
 - [Arena Walker](https://github.com/GustafMos/rsmps/wiki/Arena-Walker)
+- [Cloud Tunnel](https://github.com/GustafMos/rsmps/wiki/Cloud-Tunnel)
 - [Physics](https://github.com/GustafMos/rsmps/wiki/Physics)
 - [Drive](https://github.com/GustafMos/rsmps/wiki/Drive)
 - [Gamepad](https://github.com/GustafMos/rsmps/wiki/Gamepad)
@@ -27,6 +28,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Vector](https://github.com/GustafMos/rsmps/wiki/Vector)
 - [Marker Camera](https://github.com/GustafMos/rsmps/wiki/Marker-Camera)
 - [Region Info](https://github.com/GustafMos/rsmps/wiki/Region-Info)
+- [Subject Points](https://github.com/GustafMos/rsmps/wiki/Subject-Points)
 
 ## Nodes that take position (three numbers) (11)
 
