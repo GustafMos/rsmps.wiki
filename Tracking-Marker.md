@@ -39,6 +39,7 @@ The black and white square that Marker Camera looks for. Show it full screen on 
 
 - [Flower Net](https://github.com/GustafMos/rsmps/wiki/Flower-Net)
 - [Nested Rooms](https://github.com/GustafMos/rsmps/wiki/Nested-Rooms)
+- [Room Screen](https://github.com/GustafMos/rsmps/wiki/Room-Screen)
 - [TV Wall](https://github.com/GustafMos/rsmps/wiki/TV-Wall)
 
 ## See it working

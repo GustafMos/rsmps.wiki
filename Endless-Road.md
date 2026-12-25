@@ -15,7 +15,7 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 
 1. Add it: the car is already driving past made-up billboards. Add your own to Pictures and one line each to Names.
 2. Wire Page Input Visitor in for a web page: the visitor drives, and a click on a billboard pulls the car over.
-3. Events adds cones, balloons and ramps.
+3. Car, Landscape, Events and Signs: add each with its + button under Parts.
 
 ## In more detail
 
@@ -60,6 +60,7 @@ A low poly road without end with a car on it, past billboards with your pictures
 
 - [Visitor](https://github.com/GustafMos/rsmps/wiki/Visitor-wire) _(optional)_: Everything the visitor of a web page does, from Page Input (scroll, pointer, taps, open projects), on one wire.
 - [Projects](https://github.com/GustafMos/rsmps/wiki/Projects-wire) _(optional)_: The projects of a website (titles, words, tags, pictures), from a Project List, on one wire.
+- [Parts](https://github.com/GustafMos/rsmps/wiki/Part-wire) _(optional)_: Some settings of one node type, from one of its part nodes, into that node's "parts" input. Takes several wires.
 
 ## Wires out
 

@@ -19,6 +19,7 @@ Every wire carries one kind of thing. A wire only joins an output and an input o
 - [Web page wire](https://github.com/GustafMos/rsmps/wiki/Web-page-wire): A web page, from a Page node (wire it into another Page to make it a sub page).
 - [Room wire](https://github.com/GustafMos/rsmps/wiki/Room-wire): One room as settings, from a Room Set (wire it into Nested Rooms).
 - [Projects wire](https://github.com/GustafMos/rsmps/wiki/Projects-wire): The projects of a website (titles, words, tags, pictures), from a Project List, on one wire.
+- [Part wire](https://github.com/GustafMos/rsmps/wiki/Part-wire): Some settings of one node type, from one of its part nodes, into that node's "parts" input.
 - [Visitor wire](https://github.com/GustafMos/rsmps/wiki/Visitor-wire): Everything the visitor of a web page does, from Page Input (scroll, pointer, taps, open projects), on one wire.
 - [Plane (tracked surface) wire](https://github.com/GustafMos/rsmps/wiki/Plane-tracked-surface-wire): Where a flat surface (a screen, a wall) is in a video frame, from Planar Track.
 - [Sound wire](https://github.com/GustafMos/rsmps/wiki/Sound-wire): Sound.

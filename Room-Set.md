@@ -107,7 +107,7 @@ A little stage set: a room with patterned walls, a screen in the back wall, deco
 
 ## Wires in
 
-Nothing goes in: this node makes its result by itself.
+- [Parts](https://github.com/GustafMos/rsmps/wiki/Part-wire) _(optional)_: Some settings of one node type, from one of its part nodes, into that node's "parts" input. Takes several wires.
 
 ## Wires out
 

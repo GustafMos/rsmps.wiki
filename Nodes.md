@@ -35,7 +35,7 @@
 </details>
 
 <details>
-<summary>Generate (86)</summary>
+<summary>Generate (100)</summary>
 
 | Node | What it does | Added | Updated |
 | --- | --- | --- | --- |
@@ -66,6 +66,9 @@
 | [Draw](https://github.com/GustafMos/rsmps/wiki/Draw) | Draws your lines and shapes on a see-through background, sharp at any size. A new node shows a sample drawing. | [0.90.0-beta.51](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.51) | [0.90.0-beta.51](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.51) |
 | [Drip Trail](https://github.com/GustafMos/rsmps/wiki/Drip-Trail) | Drops fall from a point and stay where they land, as small stains or a growing pool. | [0.90.0-beta.54](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.54) | [0.90.0-beta.54](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.54) |
 | [Endless Road](https://github.com/GustafMos/rsmps/wiki/Endless-Road) | Drives a car down an endless road past your pictures on billboards. | next beta | next beta |
+| [Fall Sky](https://github.com/GustafMos/rsmps/wiki/Fall-Sky) | Sets the sky of a Free Fall. | next beta | next beta |
+| [Fall Things](https://github.com/GustafMos/rsmps/wiki/Fall-Things) | Sends your own things past in a Free Fall. | next beta | next beta |
+| [Fall Title](https://github.com/GustafMos/rsmps/wiki/Fall-Title) | Gives a Free Fall an opening with your title. | next beta | next beta |
 | [Flag](https://github.com/GustafMos/rsmps/wiki/Flag) | Shows a flag on a pole waving in the wind, and prints any picture or video on it. It uses real cloth, so it… | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.90.0-beta.47](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.47) |
 | [Flower Net](https://github.com/GustafMos/rsmps/wiki/Flower-Net) | Shows how your projects belong together, one flower open at a time. | next beta | next beta |
 | [Footprints](https://github.com/GustafMos/rsmps/wiki/Footprints) | Leaves a print each time a foot comes down, and they stay. | [0.90.0-beta.54](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.54) | [0.90.0-beta.54](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.54) |
@@ -102,7 +105,18 @@
 | [Ragdoll](https://github.com/GustafMos/rsmps/wiki/Ragdoll) | Makes a 3D Character go limp at a moment you choose and fall to the floor, optionally knocked by a hit. | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) |
 | [Reaction Diffusion](https://github.com/GustafMos/rsmps/wiki/Reaction-Diffusion) | Living patterns like leopard spots, zebra stripes, coral and fingerprints, slowly morphing. Wire a picture in… | [0.16.0](https://github.com/GustafMos/rsmps/releases/tag/v0.16.0) | [0.16.0](https://github.com/GustafMos/rsmps/releases/tag/v0.16.0) |
 | [Repeat 3D](https://github.com/GustafMos/rsmps/wiki/Repeat-3D) | Copies a 3D shape in a row, a grid or a block. | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) |
+| [Road Car](https://github.com/GustafMos/rsmps/wiki/Road-Car) | Sets the car of an Endless Road. | next beta | next beta |
+| [Road Events](https://github.com/GustafMos/rsmps/wiki/Road-Events) | Makes things happen along an Endless Road. | next beta | next beta |
+| [Road Landscape](https://github.com/GustafMos/rsmps/wiki/Road-Landscape) | Sets the land beside an Endless Road. | next beta | next beta |
+| [Road Signs](https://github.com/GustafMos/rsmps/wiki/Road-Signs) | Sets the signs of an Endless Road. | next beta | next beta |
+| [Room Decor](https://github.com/GustafMos/rsmps/wiki/Room-Decor) | Puts one piece of decor into a Room Set. | next beta | next beta |
+| [Room Face](https://github.com/GustafMos/rsmps/wiki/Room-Face) | Puts a big face on the back wall of a Room Set. | next beta | next beta |
+| [Room Figures](https://github.com/GustafMos/rsmps/wiki/Room-Figures) | Stands cut-outs in a Room Set. | next beta | next beta |
+| [Room Light](https://github.com/GustafMos/rsmps/wiki/Room-Light) | Sets the light of a Room Set. | next beta | next beta |
+| [Room Pictures](https://github.com/GustafMos/rsmps/wiki/Room-Pictures) | Hangs pictures in a Room Set. | next beta | next beta |
+| [Room Screen](https://github.com/GustafMos/rsmps/wiki/Room-Screen) | Sets the screen of a Room Set. | next beta | next beta |
 | [Room Set](https://github.com/GustafMos/rsmps/wiki/Room-Set) | Builds one room with a screen in its back wall, to fly into. | next beta | next beta |
+| [Room Title](https://github.com/GustafMos/rsmps/wiki/Room-Title) | Sets the title of a Room Set. | next beta | next beta |
 | [Scatter on Surface](https://github.com/GustafMos/rsmps/wiki/Scatter-on-Surface) | Covers the surface of a 3D model with many small copies of a thing, like sprinkles on a donut. | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) |
 | [Sculpt 3D](https://github.com/GustafMos/rsmps/wiki/Sculpt-3D) | Lets you shape a 3D Model like clay by dragging on the picture. Every stroke is saved, so you can undo it or… | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.74.1](https://github.com/GustafMos/rsmps/releases/tag/v0.74.1) |
 | [SDF 3D](https://github.com/GustafMos/rsmps/wiki/SDF-3D) | Builds a 3D scene from up to 8 simple shapes that blend smoothly into each other: blobs, morphs, twists and… | [0.6.0](https://github.com/GustafMos/rsmps/releases/tag/v0.6.0) | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) |
@@ -685,14 +699,21 @@
 </details>
 
 <details>
-<summary>Web (5)</summary>
+<summary>Web (12)</summary>
 
 | Node | What it does | Added | Updated |
 | --- | --- | --- | --- |
+| [Disc Menu](https://github.com/GustafMos/rsmps/wiki/Disc-Menu) | Turns the projects of a live page into a disc menu. | next beta | next beta |
+| [Message Form](https://github.com/GustafMos/rsmps/wiki/Message-Form) | Adds a short contact form to an About me page. | next beta | next beta |
 | [Page](https://github.com/GustafMos/rsmps/wiki/Page) | Builds a web page out of your pictures and words. The viewer shows it as you edit. | [0.90.0-beta.46](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.46) | next beta |
+| [Page Fonts](https://github.com/GustafMos/rsmps/wiki/Page-Fonts) | Sets the fonts of a live page. | next beta | next beta |
+| [Page Hints](https://github.com/GustafMos/rsmps/wiki/Page-Hints) | Tells a visitor what to do. | next beta | next beta |
 | [Page Input](https://github.com/GustafMos/rsmps/wiki/Page-Input) | Turns the scroll and pointer of a web page into numbers you can wire into anything. | next beta | next beta |
+| [Page Words](https://github.com/GustafMos/rsmps/wiki/Page-Words) | Sets the words on a live page. | next beta | next beta |
 | [Pointer Trail](https://github.com/GustafMos/rsmps/wiki/Pointer-Trail) | Draws where the pointer has been as a push map for smoke and particles. | next beta | next beta |
+| [Project Index](https://github.com/GustafMos/rsmps/wiki/Project-Index) | Sets the list of all projects. | next beta | next beta |
 | [Project List](https://github.com/GustafMos/rsmps/wiki/Project-List) | Holds your projects once, so the moving picture and the page always agree. | next beta | next beta |
+| [Project Panel](https://github.com/GustafMos/rsmps/wiki/Project-Panel) | Sets what a visitor sees when a project opens. | next beta | next beta |
 | [Subject Points](https://github.com/GustafMos/rsmps/wiki/Subject-Points) | Keeps one place per picture, like where the face is, and hands out the one a number asks for. | next beta | next beta |
 
 </details>

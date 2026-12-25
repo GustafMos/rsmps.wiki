@@ -112,6 +112,7 @@ A web page made from your project: a heading, text, your moving pictures and but
 - [Music](https://github.com/GustafMos/rsmps/wiki/Sound-wire) _(optional)_: Sound.
 - [Stills](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video). Takes several wires.
 - [Projects](https://github.com/GustafMos/rsmps/wiki/Projects-wire) _(optional)_: The projects of a website (titles, words, tags, pictures), from a Project List, on one wire.
+- [Parts](https://github.com/GustafMos/rsmps/wiki/Part-wire) _(optional)_: Some settings of one node type, from one of its part nodes, into that node's "parts" input. Takes several wires.
 - [Sub page 1](https://github.com/GustafMos/rsmps/wiki/Web-page-wire) _(optional)_: A web page, from a Page node (wire it into another Page to make it a sub page).
 - [Sub page 2](https://github.com/GustafMos/rsmps/wiki/Web-page-wire) _(optional)_: A web page, from a Page node (wire it into another Page to make it a sub page).
 - [Sub page 3](https://github.com/GustafMos/rsmps/wiki/Web-page-wire) _(optional)_: A web page, from a Page node (wire it into another Page to make it a sub page).
@@ -127,7 +128,8 @@ A web page made from your project: a heading, text, your moving pictures and but
 
 - [Page Input](https://github.com/GustafMos/rsmps/wiki/Page-Input)
 - [Project List](https://github.com/GustafMos/rsmps/wiki/Project-List)
-- [Pointer Trail](https://github.com/GustafMos/rsmps/wiki/Pointer-Trail)
+- [Page Hints](https://github.com/GustafMos/rsmps/wiki/Page-Hints)
+- [Project Index](https://github.com/GustafMos/rsmps/wiki/Project-Index)
 
 ## See it working
 
