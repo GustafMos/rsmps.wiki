@@ -53,9 +53,10 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Surface from Points](https://github.com/GustafMos/rsmps/wiki/Surface-from-Points)
 - [Mesh Warp 3D](https://github.com/GustafMos/rsmps/wiki/Mesh-Warp-3D)
 
-## Nodes that take 3d model (35)
+## Nodes that take 3d model (36)
 
 - [Copies Along Path](https://github.com/GustafMos/rsmps/wiki/Copies-Along-Path)
+- [Depth Fire & Smoke](https://github.com/GustafMos/rsmps/wiki/Depth-Fire-and-Smoke)
 - [Explosion 3D](https://github.com/GustafMos/rsmps/wiki/Explosion-3D)
 - [Liquid 3D](https://github.com/GustafMos/rsmps/wiki/Liquid-3D)
 - [Smoke & Fire 3D](https://github.com/GustafMos/rsmps/wiki/Smoke-and-Fire-3D)

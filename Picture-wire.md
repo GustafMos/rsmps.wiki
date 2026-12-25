@@ -10,7 +10,7 @@ Most nodes in RSMPS pass pictures along. A mask also fits where a picture is wan
 
 A wire joins an output to an input of the same type. Sockets are colored by type, and the app refuses a wire that does not fit.
 
-## Nodes that make picture (355)
+## Nodes that make picture (357)
 
 - [MIDI to Points](https://github.com/GustafMos/rsmps/wiki/MIDI-to-Points)
 - [Oscilloscope](https://github.com/GustafMos/rsmps/wiki/Oscilloscope)
@@ -54,6 +54,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [3D Path](https://github.com/GustafMos/rsmps/wiki/3D-Path)
 - [Text on Path](https://github.com/GustafMos/rsmps/wiki/Text-on-Path)
 - [Tube Along Path](https://github.com/GustafMos/rsmps/wiki/Tube-Along-Path)
+- [Depth Fire & Smoke](https://github.com/GustafMos/rsmps/wiki/Depth-Fire-and-Smoke)
 - [Explosion 3D](https://github.com/GustafMos/rsmps/wiki/Explosion-3D)
 - [Fluid 2D](https://github.com/GustafMos/rsmps/wiki/Fluid-2D)
 - [Fog](https://github.com/GustafMos/rsmps/wiki/Fog)
@@ -201,6 +202,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Depth from Image](https://github.com/GustafMos/rsmps/wiki/Depth-from-Image)
 - [Live Depth](https://github.com/GustafMos/rsmps/wiki/Live-Depth)
 - [Depth Slice](https://github.com/GustafMos/rsmps/wiki/Depth-Slice)
+- [Depth Stabilizer](https://github.com/GustafMos/rsmps/wiki/Depth-Stabilizer)
 - [Inpaint](https://github.com/GustafMos/rsmps/wiki/Inpaint)
 - [Paint Out](https://github.com/GustafMos/rsmps/wiki/Paint-Out)
 - [Parallax](https://github.com/GustafMos/rsmps/wiki/Parallax)
@@ -368,7 +370,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Pointer Trail](https://github.com/GustafMos/rsmps/wiki/Pointer-Trail)
 - [Subject Points](https://github.com/GustafMos/rsmps/wiki/Subject-Points)
 
-## Nodes that take picture (311)
+## Nodes that take picture (313)
 
 - [Oscilloscope](https://github.com/GustafMos/rsmps/wiki/Oscilloscope)
 - [Outlines to Audio](https://github.com/GustafMos/rsmps/wiki/Outlines-to-Audio)
@@ -414,6 +416,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Roto Shape](https://github.com/GustafMos/rsmps/wiki/Roto-Shape)
 - [Text on Path](https://github.com/GustafMos/rsmps/wiki/Text-on-Path)
 - [Tube Along Path](https://github.com/GustafMos/rsmps/wiki/Tube-Along-Path)
+- [Depth Fire & Smoke](https://github.com/GustafMos/rsmps/wiki/Depth-Fire-and-Smoke)
 - [Explosion 3D](https://github.com/GustafMos/rsmps/wiki/Explosion-3D)
 - [Fluid 2D](https://github.com/GustafMos/rsmps/wiki/Fluid-2D)
 - [Fog](https://github.com/GustafMos/rsmps/wiki/Fog)
@@ -528,6 +531,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Depth from Image](https://github.com/GustafMos/rsmps/wiki/Depth-from-Image)
 - [Live Depth](https://github.com/GustafMos/rsmps/wiki/Live-Depth)
 - [Depth Slice](https://github.com/GustafMos/rsmps/wiki/Depth-Slice)
+- [Depth Stabilizer](https://github.com/GustafMos/rsmps/wiki/Depth-Stabilizer)
 - [Inpaint](https://github.com/GustafMos/rsmps/wiki/Inpaint)
 - [Paint Out](https://github.com/GustafMos/rsmps/wiki/Paint-Out)
 - [Parallax](https://github.com/GustafMos/rsmps/wiki/Parallax)

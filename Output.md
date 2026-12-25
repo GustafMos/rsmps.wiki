@@ -5,7 +5,7 @@ Where the picture goes: save a file (picture, video, GIF, sprite sheet), and mor
 | Family | Output |
 | Added in | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) (2026-11-15) |
 | Last updated | [0.90.0-beta.30](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.30) (2026-12-15) |
-| Used in | 128 built-in templates and presets |
+| Used in | 129 built-in templates and presets |
 
 ## Known limitations
 

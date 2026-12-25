@@ -64,7 +64,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Regions To Mask](https://github.com/GustafMos/rsmps/wiki/Regions-To-Mask)
 - [Match Move](https://github.com/GustafMos/rsmps/wiki/Match-Move)
 
-## Nodes that take mask (one channel) (144)
+## Nodes that take mask (one channel) (145)
 
 - [Bit Crush](https://github.com/GustafMos/rsmps/wiki/Bit-Crush)
 - [Channels](https://github.com/GustafMos/rsmps/wiki/Channels)
@@ -92,6 +92,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Merge](https://github.com/GustafMos/rsmps/wiki/Merge)
 - [Set Alpha](https://github.com/GustafMos/rsmps/wiki/Set-Alpha)
 - [Stack Layers](https://github.com/GustafMos/rsmps/wiki/Stack-Layers)
+- [Depth Fire & Smoke](https://github.com/GustafMos/rsmps/wiki/Depth-Fire-and-Smoke)
 - [Fluid 2D](https://github.com/GustafMos/rsmps/wiki/Fluid-2D)
 - [Depth Smoke](https://github.com/GustafMos/rsmps/wiki/Depth-Smoke)
 - [Scatter on Terrain](https://github.com/GustafMos/rsmps/wiki/Scatter-on-Terrain)

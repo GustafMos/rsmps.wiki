@@ -4,7 +4,7 @@ Whatever is in front of the camera turns to smoke that rises and drifts, lit so 
 | --- | --- |
 | Family | Fire, Smoke & Water |
 | Added in | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) (2026-12-22) |
-| Last updated | [0.90.0-beta.54](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.54) (2026-12-23) |
+| Last updated | next beta |
 | Used in | 1 built-in template or preset |
 
 ## Known limitations

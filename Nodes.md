@@ -324,7 +324,7 @@
 </details>
 
 <details>
-<summary>Composite (22)</summary>
+<summary>Composite (23)</summary>
 
 | Node | What it does | Added | Updated |
 | --- | --- | --- | --- |
@@ -336,6 +336,7 @@
 | [Depth from Image](https://github.com/GustafMos/rsmps/wiki/Depth-from-Image) | Guesses how far away every part of a picture is and makes a depth map: white is near, black is far. Instant,… | [0.6.0](https://github.com/GustafMos/rsmps/releases/tag/v0.6.0) | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) |
 | [Depth Remap](https://github.com/GustafMos/rsmps/wiki/Depth-Remap) | Converts a depth picture between conventions: the Depth output of the 3D nodes (distance in scene units) and… | [0.6.0](https://github.com/GustafMos/rsmps/releases/tag/v0.6.0) | [0.90.0-beta.55](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.55) |
 | [Depth Slice](https://github.com/GustafMos/rsmps/wiki/Depth-Slice) | Splits one image into 2-4 depth layers with their hidden parts filled in, ready for Parallax. | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.90.0-beta.29](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.29) |
+| [Depth Stabilizer](https://github.com/GustafMos/rsmps/wiki/Depth-Stabilizer) | Makes a shaky depth picture calm and whole, and tells you how things move in it. | next beta | next beta |
 | [Image to Mask](https://github.com/GustafMos/rsmps/wiki/Image-to-Mask) | Use one channel of an image (brightness, alpha, red, green or blue) as a mask. | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.90.0-beta.26](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.26) |
 | [Inpaint](https://github.com/GustafMos/rsmps/wiki/Inpaint) | Removes the masked area and fills it by interpolating between the surrounding edge pixels (GPU push-pull with… | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) |
 | [Light Wrap](https://github.com/GustafMos/rsmps/wiki/Light-Wrap) | Puts a see-through picture (a 3D render, a cutout) over a background and bleeds the background's light onto… | [0.90.0-beta.17](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.17) | [0.90.0-beta.17](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.17) |
@@ -601,11 +602,12 @@
 </details>
 
 <details>
-<summary>Fire, Smoke &amp; Water (10)</summary>
+<summary>Fire, Smoke &amp; Water (11)</summary>
 
 | Node | What it does | Added | Updated |
 | --- | --- | --- | --- |
-| [Depth Smoke](https://github.com/GustafMos/rsmps/wiki/Depth-Smoke) | Whatever is in front of the camera turns to smoke that rises and drifts, lit so its shape shows. It smokes as… | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) | [0.90.0-beta.54](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.54) |
+| [Depth Fire & Smoke](https://github.com/GustafMos/rsmps/wiki/Depth-Fire-and-Smoke) | What the camera sees smokes heavily and can burn, lit by one cone of light on a floor. It works as soon as… | next beta | next beta |
+| [Depth Smoke](https://github.com/GustafMos/rsmps/wiki/Depth-Smoke) | Whatever is in front of the camera turns to smoke that rises and drifts, lit so its shape shows. It smokes as… | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) | next beta |
 | [Explosion 3D](https://github.com/GustafMos/rsmps/wiki/Explosion-3D) | An explosion that really flows: a flash and fireball, then a billowing smoke cloud that rolls up and fades,… | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.90.0-beta.47](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.47) |
 | [Fluid 2D](https://github.com/GustafMos/rsmps/wiki/Fluid-2D) | Animated smoke, ink, fire or paint that flows and curls like the real thing, on a transparent background. It… | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.90.0-beta.46](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.46) |
 | [Fog](https://github.com/GustafMos/rsmps/wiki/Fog) | Fog and mist in your 3D scene. Alone it shows soft mist drifting over the floor; with a picture and its Depth… | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.90.0-beta.18](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.18) |

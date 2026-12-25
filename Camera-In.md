@@ -5,7 +5,7 @@ Live picture from a webcam, the camera of this phone or tablet, or another captu
 | Family | Input |
 | Added in | [0.5.0](https://github.com/GustafMos/rsmps/releases/tag/v0.5.0) (2026-11-16) |
 | Last updated | [0.90.0-beta.51](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.51) (2026-12-22) |
-| Used in | 7 built-in templates and presets |
+| Used in | 8 built-in templates and presets |
 
 ## Known limitations
 

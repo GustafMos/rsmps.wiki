@@ -25,11 +25,12 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Marker Camera](https://github.com/GustafMos/rsmps/wiki/Marker-Camera)
 - [Camera Tracker](https://github.com/GustafMos/rsmps/wiki/Camera-Tracker)
 
-## Nodes that take camera (80)
+## Nodes that take camera (81)
 
 - [Copies Along Path](https://github.com/GustafMos/rsmps/wiki/Copies-Along-Path)
 - [3D Path](https://github.com/GustafMos/rsmps/wiki/3D-Path)
 - [Tube Along Path](https://github.com/GustafMos/rsmps/wiki/Tube-Along-Path)
+- [Depth Fire & Smoke](https://github.com/GustafMos/rsmps/wiki/Depth-Fire-and-Smoke)
 - [Explosion 3D](https://github.com/GustafMos/rsmps/wiki/Explosion-3D)
 - [Fog](https://github.com/GustafMos/rsmps/wiki/Fog)
 - [Liquid 3D](https://github.com/GustafMos/rsmps/wiki/Liquid-3D)

@@ -5,7 +5,7 @@ Shows how near everything in your camera or playing video is, live: white is nea
 | Family | Composite |
 | Added in | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) (2026-12-22) |
 | Last updated | [0.90.0-beta.54](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.54) (2026-12-23) |
-| Used in | 3 built-in templates and presets |
+| Used in | 4 built-in templates and presets |
 
 ## Known limitations
 
@@ -58,4 +58,4 @@ These templates use it. Open one and press play.
 
 - **Rain on your camera** (template): It rains in your room: drops splash on you and the floor and pass behind you, using live depth. Allow the camera and press play.
 - **Smoke portrait** (template): You, made of smoke in 3D, live: drag Turn to look around yourself and set the light and the wind. Move Farthest until only you are left. Allow the camera and press play.
-- **Relight a video** (template): New light on your camera or your own video, with shadows and glow from depth. Allow the camera and press play, then select the Light and move it around.
+- **Burning portrait** (template): You, on fire, live: heavy smoke slides off you and flames lick at your outline. Move Farthest until only you are left. Allow the camera and press play.
