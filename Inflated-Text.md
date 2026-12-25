@@ -34,6 +34,9 @@ Soft balloon letters of liquid chrome that mirror a photo studio hung with your 
 - **Weight**: Starts at 800. Goes from 100 to 900, whole numbers only.
 - **Italic**: A switch, off to start with.
 - **Size**: Starts at 1. Goes from 0.2 to 2.
+- **Tall: size** _(advanced)_: Multiplies Size in upright pictures, such as on a phone. Starts at 1. Goes from 0.2 to 2.
+- **Up or down**: Moves everything up (above 0) or down, in half picture heights. Starts at 0. Goes from -1 to 1.
+- **Tall: up or down** _(advanced)_: Added to Up or down in upright pictures, such as on a phone. Starts at 0. Goes from -1 to 1.
 - **Thickness**: Starts at 1. Goes from 0.6 to 1.5.
 - **Melt**: 0 = letters, 1 = a pool. With Springy letters: rising, they pour into a puddle along the bottom; falling, they spring back up. Starts at 0. Goes from 0 to 1.
 - **Motion**: Letters sway and drops circle, this many times. 0 = still. Starts at 0 cycles per loop, or per second (the unit button). Goes from 0 to 8.

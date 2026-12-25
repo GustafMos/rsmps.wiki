@@ -10,7 +10,7 @@ Most nodes in RSMPS pass pictures along. A mask also fits where a picture is wan
 
 A wire joins an output to an input of the same type. Sockets are colored by type, and the app refuses a wire that does not fit.
 
-## Nodes that make picture (357)
+## Nodes that make picture (359)
 
 - [MIDI to Points](https://github.com/GustafMos/rsmps/wiki/MIDI-to-Points)
 - [Oscilloscope](https://github.com/GustafMos/rsmps/wiki/Oscilloscope)
@@ -44,6 +44,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [White Balance](https://github.com/GustafMos/rsmps/wiki/White-Balance)
 - [Combine Shapes](https://github.com/GustafMos/rsmps/wiki/Combine-Shapes)
 - [Light Wrap](https://github.com/GustafMos/rsmps/wiki/Light-Wrap)
+- [Look Slider](https://github.com/GustafMos/rsmps/wiki/Look-Slider)
 - [Merge](https://github.com/GustafMos/rsmps/wiki/Merge)
 - [Mix Images](https://github.com/GustafMos/rsmps/wiki/Mix-Images)
 - [Set Alpha](https://github.com/GustafMos/rsmps/wiki/Set-Alpha)
@@ -156,6 +157,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Pattern](https://github.com/GustafMos/rsmps/wiki/Pattern)
 - [Physics](https://github.com/GustafMos/rsmps/wiki/Physics)
 - [Pickups](https://github.com/GustafMos/rsmps/wiki/Pickups)
+- [Picture Column](https://github.com/GustafMos/rsmps/wiki/Picture-Column)
 - [Decal](https://github.com/GustafMos/rsmps/wiki/Decal)
 - [Pop-up Book](https://github.com/GustafMos/rsmps/wiki/Pop-up-Book)
 - [Projector Camera](https://github.com/GustafMos/rsmps/wiki/Projector-Camera)
@@ -370,7 +372,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Pointer Trail](https://github.com/GustafMos/rsmps/wiki/Pointer-Trail)
 - [Subject Points](https://github.com/GustafMos/rsmps/wiki/Subject-Points)
 
-## Nodes that take picture (313)
+## Nodes that take picture (314)
 
 - [Oscilloscope](https://github.com/GustafMos/rsmps/wiki/Oscilloscope)
 - [Outlines to Audio](https://github.com/GustafMos/rsmps/wiki/Outlines-to-Audio)
@@ -405,6 +407,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Combine Shapes](https://github.com/GustafMos/rsmps/wiki/Combine-Shapes)
 - [Image to Mask](https://github.com/GustafMos/rsmps/wiki/Image-to-Mask)
 - [Light Wrap](https://github.com/GustafMos/rsmps/wiki/Light-Wrap)
+- [Look Slider](https://github.com/GustafMos/rsmps/wiki/Look-Slider)
 - [Merge](https://github.com/GustafMos/rsmps/wiki/Merge)
 - [Mix Images](https://github.com/GustafMos/rsmps/wiki/Mix-Images)
 - [Set Alpha](https://github.com/GustafMos/rsmps/wiki/Set-Alpha)

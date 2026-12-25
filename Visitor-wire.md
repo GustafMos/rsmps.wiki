@@ -12,8 +12,9 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 
 - [Page Input](https://github.com/GustafMos/rsmps/wiki/Page-Input)
 
-## Nodes that take visitor (11)
+## Nodes that take visitor (13)
 
+- [Look Slider](https://github.com/GustafMos/rsmps/wiki/Look-Slider)
 - [Depth Flight](https://github.com/GustafMos/rsmps/wiki/Depth-Flight)
 - [Turning Discs](https://github.com/GustafMos/rsmps/wiki/Turning-Discs)
 - [Inflated Text](https://github.com/GustafMos/rsmps/wiki/Inflated-Text)
@@ -22,6 +23,7 @@ A wire joins an output to an input of the same type. Sockets are colored by type
 - [Flower Net](https://github.com/GustafMos/rsmps/wiki/Flower-Net)
 - [Free Fall](https://github.com/GustafMos/rsmps/wiki/Free-Fall)
 - [Nested Rooms](https://github.com/GustafMos/rsmps/wiki/Nested-Rooms)
+- [Picture Column](https://github.com/GustafMos/rsmps/wiki/Picture-Column)
 - [Pop-up Book](https://github.com/GustafMos/rsmps/wiki/Pop-up-Book)
 - [TV Wall](https://github.com/GustafMos/rsmps/wiki/TV-Wall)
 - [Pointer Trail](https://github.com/GustafMos/rsmps/wiki/Pointer-Trail)

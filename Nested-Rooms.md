@@ -30,6 +30,8 @@ A room with a screen in its back wall, and inside the screen the next room, and 
 - **Pointer Y**: Looks up and down. Starts at 0. Goes from -1 to 1.
 - **Sit down**: 1 sits you in front of the screen of the room you are in. Starts at 0. Goes from 0 to 1.
 - **Screen picture**: Which wall picture that screen shows. Starts at 0. At least 0.
+- **Things arrive**: Fade in: figures, titles and wall pictures come up softly, and fade out as you pass them. Choices: Pop in; Fade in. Starts as Pop in.
+- **Fade time**: How long a thing takes to come up. Starts at 1.6 seconds. Goes from 0.2 to 6.
 - **Glass** _(advanced)_: Starts at 1. Goes from 0 to 2.
 - **Ripple** _(advanced)_: The wave just after you pass through the glass. Starts at 1. Goes from 0 to 2.
 - **Sway** _(advanced)_: The camera breathing and the decor moving. Starts at 1. Goes from 0 to 3.

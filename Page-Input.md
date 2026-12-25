@@ -30,6 +30,7 @@ What a visitor of your web page does, as numbers: how far they have scrolled, in
 - **Position**: Starts at 0.47. Goes from 0 to 1000.
 - **Open** _(advanced)_: By hand: how far a project is open beside the picture. Starts at 0. Goes from 0 to 1.
 - **Picture** _(advanced)_: By hand: which picture of the open project shows. Starts at 0. Goes from 0 to 1000, whole numbers only.
+- **Sideways** _(advanced)_: By hand: the Sideways count. Starts at 0. Goes from -1000 to 1000.
 - **Preview start** _(advanced)_: Starts at 0.1. Goes from 0 to 1000.
 - **Moves**: Choices: Fall (The live page drifts by itself and the visitor pushes it on); Step by step (The live page waits. One swipe, wheel notch, arrow key or button goes one section on); Drive (The live page goes forward by itself. Hold for gas, tap or wheel for a boost, drag sideways to steer. Wire Lane into the steering); Fall and steer (Up and down scrolls like a page, dragging sideways or Left and Right steers and stays. A tap only counts. Wire Lane, Taps and Tap X into Free Fall); Look round (The live page stays where it is: a drag or the wheel turns and raises the view, arrow keys pick things. Wire Look X and Look Y into the camera); Turn pages (The pages of a book: a finger takes a page along, the wheel holds it in the air, the sides and arrow keys turn one. Before the first section and after the last is the shut cover. Down and Watch are told: wire Brake, Watch and Watched project into Pop-up Book); Roam (A net of things, one open at a time: hover or tap opens, drag pans, turns or pulls, wheel and pinch zoom. Position is -1 while nothing is open. Wire into Flower Net). Starts as Fall.
 - **Show by itself**: Project numbers, like 2 0 5 (0 = the first): they open one after another until the first touch, and in the editor. Empty = none. Text.
@@ -43,6 +44,8 @@ What a visitor of your web page does, as numbers: how far they have scrolled, in
 - **Rest**: How much the fall slows there. 0 = even speed. Starts at 0.72. Goes from 0 to 0.95.
 - **Open: stay put** _(advanced)_: A project opening beside the picture leaves the page where it is, instead of going to its section. A switch, off to start with.
 - **Swipe sideways** _(advanced)_: Only a quick sideways swipe turns the page: a finger dragging on the picture is left to the picture. A switch, off to start with.
+- **Sideways counts** _(advanced)_: A sideways swipe, a sideways wheel, or the Left and Right keys count the Sideways output up or down instead of turning the page. A switch, off to start with.
+- **Hold to grab** _(advanced)_: A finger that rests on a thing in the picture has grabbed it: the page stays until it lifts. A mouse grabs at once. A switch, off to start with.
 - **Tap goes there** _(advanced)_: A tap on a thing in the picture that belongs to another section, or a mouse resting on it, goes there. A tap on the current one opens it. A switch, off to start with.
 - **Loop round**: After the last section comes the first, so the page never ends. A switch, on to start with.
 - **Section lengths** _(advanced)_: How long each section is compared with the others, like 1.35 1 1. Empty = all the same. Text.
@@ -61,7 +64,7 @@ What a visitor of your web page does, as numbers: how far they have scrolled, in
 - **Drag per section** _(advanced)_: How far a finger drags for one section, in window heights (or widths, see Drag measured in). Starts at 0.28. Goes from 0.02 to 4.
 - **Drag measured in** _(advanced)_: Choices: Window height; Window width (Good for pictures that move sideways. A window wider than 1120 pixels counts as that wide). Starts as Window height.
 - **Drag direction** _(advanced)_: Choices: Both (Up and sideways both move the page); Up and down (Only up and down moves it); First stroke (The way a stroke starts is the way it counts). Starts as Both.
-- **Advanced outputs**: Shows Scroll speed, Pointer X, Pointer Y, Finger X, Finger Y, Pointer speed, Press, Rest time, Open, Open project, Picture number, Hover, Drag, Lane, Gas, Brake, Taps, Tap X, Tap Y, Tapped thing, Look X, Look Y, Pan X, Pan Y, Zoom, Grab, Pointing, Watch, Watched project, Menu view, Page over it and Window height. A switch, off to start with.
+- **Advanced outputs**: Shows Scroll speed, Pointer X, Pointer Y, Finger X, Finger Y, Pointer speed, Press, Rest time, Open, Open project, Picture number, Hover, Drag, Sideways, Lane, Gas, Brake, Taps, Tap X, Tap Y, Tapped thing, Look X, Look Y, Pan X, Pan Y, Zoom, Grab, Pointing, Watch, Watched project, Menu view, Page over it and Window height. A switch, off to start with.
 
 ## Wires in
 
@@ -86,6 +89,7 @@ What a visitor of your web page does, as numbers: how far they have scrolled, in
 - [Hover](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.
 - [Picture number](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.
 - [Drag](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.
+- [Sideways](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.
 - [Lane](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.
 - [Gas](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.
 - [Brake](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.

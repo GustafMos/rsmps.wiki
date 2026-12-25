@@ -35,7 +35,7 @@
 </details>
 
 <details>
-<summary>Generate (100)</summary>
+<summary>Generate (101)</summary>
 
 | Node | What it does | Added | Updated |
 | --- | --- | --- | --- |
@@ -100,6 +100,7 @@
 | [Particles](https://github.com/GustafMos/rsmps/wiki/Particles) | Dust, snow, rain, sparks, bubbles, fireflies, confetti or twinkling stars. | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) |
 | [Pattern](https://github.com/GustafMos/rsmps/wiki/Pattern) | Checkerboard, stripes, grid, dots, hexagons or bricks in two colors. Can scroll in a perfect loop. | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.71.0](https://github.com/GustafMos/rsmps/releases/tag/v0.71.0) |
 | [Physics](https://github.com/GustafMos/rsmps/wiki/Physics) | Makes objects fall and bounce. Wire the World AR Camera into this node and they land on the real floor. | [0.54.0](https://github.com/GustafMos/rsmps/releases/tag/v0.54.0) | [0.90.0-beta.22](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.22) |
+| [Picture Column](https://github.com/GustafMos/rsmps/wiki/Picture-Column) | Lays out the pictures of each project like a magazine spread you scroll through. | next beta | next beta |
 | [Pop-up Book](https://github.com/GustafMos/rsmps/wiki/Pop-up-Book) | Turns your projects into the spreads of a pop-up book. | next beta | next beta |
 | [Projector Camera](https://github.com/GustafMos/rsmps/wiki/Projector-Camera) | Finds where a real projector stands from your 3D model, so the picture lands on the real object. Wire its… | [0.90.0-beta.32](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.32) | [0.90.0-beta.32](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.32) |
 | [Ragdoll](https://github.com/GustafMos/rsmps/wiki/Ragdoll) | Makes a 3D Character go limp at a moment you choose and fall to the floor, optionally knocked by a hit. | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) | [0.74.0](https://github.com/GustafMos/rsmps/releases/tag/v0.74.0) |
@@ -324,7 +325,7 @@
 </details>
 
 <details>
-<summary>Composite (23)</summary>
+<summary>Composite (24)</summary>
 
 | Node | What it does | Added | Updated |
 | --- | --- | --- | --- |
@@ -341,6 +342,7 @@
 | [Inpaint](https://github.com/GustafMos/rsmps/wiki/Inpaint) | Removes the masked area and fills it by interpolating between the surrounding edge pixels (GPU push-pull with… | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) |
 | [Light Wrap](https://github.com/GustafMos/rsmps/wiki/Light-Wrap) | Puts a see-through picture (a 3D render, a cutout) over a background and bleeds the background's light onto… | [0.90.0-beta.17](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.17) | [0.90.0-beta.17](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.17) |
 | [Live Depth](https://github.com/GustafMos/rsmps/wiki/Live-Depth) | Shows how near everything in your camera or playing video is, live: white is near, black is far. | [0.90.0-beta.45](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.45) | [0.90.0-beta.54](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.54) |
+| [Look Slider](https://github.com/GustafMos/rsmps/wiki/Look-Slider) | Swipes between several looks of one picture, like the filters of a camera app. | next beta | next beta |
 | [Merge](https://github.com/GustafMos/rsmps/wiki/Merge) | Put a foreground over a background with a blend mode. The background sets the output size. | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | next beta |
 | [Mix Images](https://github.com/GustafMos/rsmps/wiki/Mix-Images) | Cross-fade between two images. If they differ in size, image B is stretched to the size of A. | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) |
 | [Paint Out](https://github.com/GustafMos/rsmps/wiki/Paint-Out) | Removes a masked thing from a video, using what other moments of it show there. | [0.90.0-beta.46](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.46) | [0.90.0-beta.46](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.46) |
@@ -349,7 +351,7 @@
 | [Relight](https://github.com/GustafMos/rsmps/wiki/Relight) | Puts new light on a video or photo, with shadows, as if lamps stood in the scene. | [0.90.0-beta.48](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.48) | [0.90.0-beta.48](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.48) |
 | [Set Alpha](https://github.com/GustafMos/rsmps/wiki/Set-Alpha) | Use a mask as the image transparency: white keeps the image, black makes it see-through. | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) |
 | [Split Layers](https://github.com/GustafMos/rsmps/wiki/Split-Layers) | Splits an image into a foreground cutout and a background with the subject removed and filled in, ready for… | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) |
-| [Stack Layers](https://github.com/GustafMos/rsmps/wiki/Stack-Layers) | Layer many images on top of each other. The top row of the list is drawn on top, the bottom row sets the… | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.90.0-beta.52](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.52) |
+| [Stack Layers](https://github.com/GustafMos/rsmps/wiki/Stack-Layers) | Layer many images on top of each other. The top row of the list is drawn on top, the bottom row sets the… | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | next beta |
 | [Switch](https://github.com/GustafMos/rsmps/wiki/Switch) | Pick one of several images by number. The index wraps around, so it pairs well with Batch Item or Time… | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) | [0.4.0](https://github.com/GustafMos/rsmps/blob/main/CHANGELOG.md) |
 
 </details>
