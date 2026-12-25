@@ -685,13 +685,14 @@
 </details>
 
 <details>
-<summary>Web (4)</summary>
+<summary>Web (5)</summary>
 
 | Node | What it does | Added | Updated |
 | --- | --- | --- | --- |
 | [Page](https://github.com/GustafMos/rsmps/wiki/Page) | Builds a web page out of your pictures and words. The viewer shows it as you edit. | [0.90.0-beta.46](https://github.com/GustafMos/rsmps/releases/tag/v0.90.0-beta.46) | next beta |
 | [Page Input](https://github.com/GustafMos/rsmps/wiki/Page-Input) | Turns the scroll and pointer of a web page into numbers you can wire into anything. | next beta | next beta |
 | [Pointer Trail](https://github.com/GustafMos/rsmps/wiki/Pointer-Trail) | Draws where the pointer has been as a push map for smoke and particles. | next beta | next beta |
+| [Project List](https://github.com/GustafMos/rsmps/wiki/Project-List) | Holds your projects once, so the moving picture and the page always agree. | next beta | next beta |
 | [Subject Points](https://github.com/GustafMos/rsmps/wiki/Subject-Points) | Keeps one place per picture, like where the face is, and hands out the one a number asks for. | next beta | next beta |
 
 </details>

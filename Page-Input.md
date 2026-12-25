@@ -13,10 +13,10 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 
 ## How to use
 
-1. Add it. It plays a preview by itself: Position runs through the sections once per loop.
-2. Wire Progress into Depth Flight, and Section into Media Switcher Index.
+1. Wire Visitor into a page world such as Endless Road or Free Fall: it plays a preview by itself.
+2. For your own picture, wire Progress into Depth Flight and Section into Media Switcher Index.
 3. Set Sections to how many parts your page has. Choose Preview By hand to hold one moment.
-4. Choose Moves: Fall, Step by step, Turn pages, Drive, Fall and steer, Look round or Roam (for Flower Net). Advanced outputs has Lane to steer with, and Open for projects beside.
+4. Choose Moves: Fall, Step by step, Turn pages, Drive, Fall and steer, Look round or Roam (for Flower Net). Advanced outputs shows single numbers.
 
 ## In more detail
 
@@ -65,10 +65,11 @@ What a visitor of your web page does, as numbers: how far they have scrolled, in
 
 ## Wires in
 
-Nothing goes in: this node makes its result by itself.
+- [Projects](https://github.com/GustafMos/rsmps/wiki/Projects-wire) _(optional)_: The projects of a website (titles, words, tags, pictures), from a Project List, on one wire.
 
 ## Wires out
 
+- [Visitor](https://github.com/GustafMos/rsmps/wiki/Visitor-wire): Everything the visitor of a web page does, from Page Input (scroll, pointer, taps, open projects), on one wire.
 - [Section](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.
 - [Progress](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.
 - [Position](https://github.com/GustafMos/rsmps/wiki/Number-wire): A single number.

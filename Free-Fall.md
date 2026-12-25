@@ -14,8 +14,8 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 ## How to use
 
 1. Add it: a made-up figure is already falling. Wire a cut-out of a person into Figure, add your own to Pictures.
-2. For a web page set Page Input Moves to Fall and steer, wire Position and turn Fall by itself off.
-3. Wire Lane, Taps, Tap X and Tap Y too; Open and Open project turn to a picture. Opening scene adds a title.
+2. Wire Page Input Visitor in for a web page. Set its Moves to Fall and steer to let visitors steer.
+3. A click on a picture turns to it. Opening scene adds a title.
 
 ## In more detail
 
@@ -58,6 +58,8 @@ A person falls through a sky of drifting clouds, past stacks of your pictures th
 
 ## Wires in
 
+- [Visitor](https://github.com/GustafMos/rsmps/wiki/Visitor-wire) _(optional)_: Everything the visitor of a web page does, from Page Input (scroll, pointer, taps, open projects), on one wire.
+- [Projects](https://github.com/GustafMos/rsmps/wiki/Projects-wire) _(optional)_: The projects of a website (titles, words, tags, pictures), from a Project List, on one wire.
 - [Figure](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video).
 
 ## Wires out

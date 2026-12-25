@@ -16,7 +16,7 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 1. It works as added: type your word into Text. An empty Text shows nothing.
 2. Wire pictures or videos into Reflections (up to 16). Without any, made-up colour panels are used.
 3. For several words or symbols, tick One word per line and wire a number into Word number.
-4. To poke it, switch on Poke and wire numbers into Pointer X, Pointer Y and Press.
+4. To poke it, switch on Poke and wire Page Input Visitor in, or numbers into Pointer X, Pointer Y and Press.
 
 ## In more detail
 
@@ -55,6 +55,7 @@ Soft balloon letters of liquid chrome that mirror a photo studio hung with your 
 
 ## Wires in
 
+- [Visitor](https://github.com/GustafMos/rsmps/wiki/Visitor-wire) _(optional)_: Everything the visitor of a web page does, from Page Input (scroll, pointer, taps, open projects), on one wire.
 - [Size from](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video).
 - [Reflections](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video). Takes several wires.
 - [Next reflections](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video). Takes several wires.

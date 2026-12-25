@@ -15,7 +15,7 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 
 1. Add it. It shows made-up pictures; add your own to Pictures.
 2. Choose River, Wall or Ring and drag Position.
-3. Wire Page Input Position into Position and Scroll speed into Speed. On a Page with projects a click opens one.
+3. Wire Page Input Visitor in. On a Page with projects a click opens one.
 
 ## In more detail
 
@@ -52,6 +52,8 @@ Many pictures at once, as a river, a wall or a ring. Each one is a sharp picture
 
 ## Wires in
 
+- [Visitor](https://github.com/GustafMos/rsmps/wiki/Visitor-wire) _(optional)_: Everything the visitor of a web page does, from Page Input (scroll, pointer, taps, open projects), on one wire.
+- [Projects](https://github.com/GustafMos/rsmps/wiki/Projects-wire) _(optional)_: The projects of a website (titles, words, tags, pictures), from a Project List, on one wire.
 - [Backdrop](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video).
 
 ## Wires out

@@ -15,7 +15,7 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 
 1. Add it: a made-up pile appears. Drag Open to fly into one set.
 2. Add your files to Pictures. Per item says how many belong to each project.
-3. For a web page wire Page Input Hover, Open, Open project and Picture number, then its picture into a Page.
+3. For a web page wire Page Input Visitor in, then its picture into a Page.
 
 ## In more detail
 
@@ -67,7 +67,8 @@ A pile of old tube televisions in a dim shop, each playing its own pictures and 
 
 ## Wires in
 
-Nothing goes in: this node makes its result by itself.
+- [Visitor](https://github.com/GustafMos/rsmps/wiki/Visitor-wire) _(optional)_: Everything the visitor of a web page does, from Page Input (scroll, pointer, taps, open projects), on one wire.
+- [Projects](https://github.com/GustafMos/rsmps/wiki/Projects-wire) _(optional)_: The projects of a website (titles, words, tags, pictures), from a Project List, on one wire.
 
 ## Wires out
 

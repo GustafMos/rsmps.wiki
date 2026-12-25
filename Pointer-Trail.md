@@ -15,7 +15,7 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 
 1. Add it. A gentle made-up stroke moves by itself in the editor.
 2. Wire Push map into the Push map of Cloud Tunnel or Depth Flight.
-3. Raise Size or Strength if the push is hard to see.
+3. Raise Size or Strength if the push is hard to see. On a web page wire Page Input Visitor in for taps.
 
 ## In more detail
 
@@ -33,7 +33,7 @@ The pointer of a web page as a small map: where it has been, fading, and which w
 
 ## Wires in
 
-Nothing goes in: this node makes its result by itself.
+- [Visitor](https://github.com/GustafMos/rsmps/wiki/Visitor-wire) _(optional)_: Everything the visitor of a web page does, from Page Input (scroll, pointer, taps, open projects), on one wire.
 
 ## Wires out
 

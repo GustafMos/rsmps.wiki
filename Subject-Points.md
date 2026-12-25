@@ -31,6 +31,7 @@ Remembers where the subject is in each picture of a list and gives out that plac
 ## Wires in
 
 - [Picture](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video).
+- [Projects](https://github.com/GustafMos/rsmps/wiki/Projects-wire) _(optional)_: The projects of a website (titles, words, tags, pictures), from a Project List, on one wire.
 
 ## Wires out
 

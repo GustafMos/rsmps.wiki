@@ -15,7 +15,7 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 
 1. Wire a picture into Picture A. Without Picture B it turns into its own mirror image.
 2. Drag Progress: 0 is A sharp, 1 is B sharp, in between the cloud turns.
-3. Wire Page Input Progress into Progress to turn it by scrolling.
+3. To turn it by scrolling wire Page Input Progress into Progress. Page Input Visitor adds speed and pointer.
 
 ## Needs to be wired
 
@@ -59,6 +59,7 @@ Two pictures in one cloud of soft discs. Seen from the front it is the first pic
 
 ## Wires in
 
+- [Visitor](https://github.com/GustafMos/rsmps/wiki/Visitor-wire) _(optional)_: Everything the visitor of a web page does, from Page Input (scroll, pointer, taps, open projects), on one wire.
 - [Picture A](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(needed)_: A picture (one frame of a picture or video).
 - [Picture B](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video).
 - [Behind](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video).

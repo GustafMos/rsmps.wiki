@@ -15,8 +15,8 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 
 1. Add it: made-up projects appear. Drag Position to open the next one.
 2. Write your own in Projects, one per line: Name | tags | #colour. Add their pictures to Pictures.
-3. For a web page wire Page Input Position, Hover, Open and Open project, then its picture into a Page.
-4. To pull, turn and zoom it: set Movement to Its own springs, Page Input Moves to Roam, and wire the same-named outputs (Grab, Pan, Look into Turn, Zoom, Finger, Press, Pointing).
+3. For a web page wire Page Input Visitor in, then its picture into a Page.
+4. To pull, turn and zoom it: set Movement to Its own springs and Page Input Moves to Roam.
 
 ## In more detail
 
@@ -54,7 +54,8 @@ Your projects as glass buds tied by striped cords to what they share. The open o
 
 ## Wires in
 
-Nothing goes in: this node makes its result by itself.
+- [Visitor](https://github.com/GustafMos/rsmps/wiki/Visitor-wire) _(optional)_: Everything the visitor of a web page does, from Page Input (scroll, pointer, taps, open projects), on one wire.
+- [Projects](https://github.com/GustafMos/rsmps/wiki/Projects-wire) _(optional)_: The projects of a website (titles, words, tags, pictures), from a Project List, on one wire.
 
 ## Wires out
 

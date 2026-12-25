@@ -14,9 +14,8 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 ## How to use
 
 1. Add it: the car is already driving past made-up billboards. Add your own to Pictures and one line each to Names.
-2. For a web page wire Page Input Position into Position and turn Drive by itself off.
-3. Wire Page Input Open, Open project and Hover too: a click on a billboard pulls the car over.
-4. Wire Lane, Gas, Brake and Taps to let visitors drive. Events adds cones, balloons and ramps.
+2. Wire Page Input Visitor in for a web page: the visitor drives, and a click on a billboard pulls the car over.
+3. Events adds cones, balloons and ramps.
 
 ## In more detail
 
@@ -59,7 +58,8 @@ A low poly road without end with a car on it, past billboards with your pictures
 
 ## Wires in
 
-Nothing goes in: this node makes its result by itself.
+- [Visitor](https://github.com/GustafMos/rsmps/wiki/Visitor-wire) _(optional)_: Everything the visitor of a web page does, from Page Input (scroll, pointer, taps, open projects), on one wire.
+- [Projects](https://github.com/GustafMos/rsmps/wiki/Projects-wire) _(optional)_: The projects of a website (titles, words, tags, pictures), from a Project List, on one wire.
 
 ## Wires out
 

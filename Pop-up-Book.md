@@ -15,7 +15,7 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 
 1. Add it: a made-up book appears. Drag Position to turn the pages.
 2. Add files to Pictures, or write Spreads: a line "spread Title | By", then one line per paper part.
-3. For a web page wire Page Input Position, Open and Open project, set Start page to 1, then its picture into a Page.
+3. For a web page wire Page Input Visitor in, set Start page to 1, then its picture into a Page.
 
 ## In more detail
 
@@ -53,7 +53,7 @@ A paper book on a table whose pages turn and whose cut-outs rise as each spread 
 
 ## Wires in
 
-Nothing goes in: this node makes its result by itself.
+- [Visitor](https://github.com/GustafMos/rsmps/wiki/Visitor-wire) _(optional)_: Everything the visitor of a web page does, from Page Input (scroll, pointer, taps, open projects), on one wire.
 
 ## Wires out
 

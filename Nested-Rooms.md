@@ -15,8 +15,8 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 
 1. Add it: three made-up rooms appear. Drag Position to fly into the screen.
 2. Wire Room Sets into Rooms, in the order you want to visit them.
-3. Wire Page Input Position into Position for a web page, or an animated number for a video.
-4. On a web page, wall pictures open their project and the screen flies in; wire Taps and Tapped thing and figures hop.
+3. Wire Page Input Visitor in for a web page, or an animated number into Position for a video.
+4. On a web page, wall pictures open their project, the screen flies in, and a tapped figure hops.
 
 ## In more detail
 
@@ -43,6 +43,7 @@ A room with a screen in its back wall, and inside the screen the next room, and 
 
 ## Wires in
 
+- [Visitor](https://github.com/GustafMos/rsmps/wiki/Visitor-wire) _(optional)_: Everything the visitor of a web page does, from Page Input (scroll, pointer, taps, open projects), on one wire.
 - [Rooms](https://github.com/GustafMos/rsmps/wiki/Room-wire) _(optional)_: One room as settings, from a Room Set (wire it into Nested Rooms). Takes several wires.
 
 ## Wires out

@@ -16,7 +16,7 @@ None recorded. Found one? [Report it](https://github.com/GustafMos/rsmps/issues/
 1. Wire your picture into Picture. It is shown while still forming.
 2. Drag Progress: at 0.47 it is exactly your picture, at 1 you have flown through it.
 3. Wire a depth map (the AI Depth node makes one) into Depth map so near things stand out.
-4. Wire Page Input Progress into Progress, and Cloud Tunnel after it for the sky.
+4. Wire Page Input Visitor in to fall by scrolling, and Cloud Tunnel after it for the sky.
 
 ## Needs to be wired
 
@@ -50,6 +50,7 @@ A picture as a relief of its depth map that you fall through: soft cloud gathers
 
 ## Wires in
 
+- [Visitor](https://github.com/GustafMos/rsmps/wiki/Visitor-wire) _(optional)_: Everything the visitor of a web page does, from Page Input (scroll, pointer, taps, open projects), on one wire.
 - [Picture](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(needed)_: A picture (one frame of a picture or video).
 - [Depth map](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video).
 - [Second picture](https://github.com/GustafMos/rsmps/wiki/Picture-wire) _(optional)_: A picture (one frame of a picture or video).

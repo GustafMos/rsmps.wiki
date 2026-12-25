@@ -30,7 +30,7 @@ Holds a list of pictures or videos and shows the one a number asks for. Next is 
 
 ## Wires in
 
-Nothing goes in: this node makes its result by itself.
+- [Projects](https://github.com/GustafMos/rsmps/wiki/Projects-wire) _(optional)_: The projects of a website (titles, words, tags, pictures), from a Project List, on one wire.
 
 ## Wires out
 
